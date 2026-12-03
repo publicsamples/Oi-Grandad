@@ -154,6 +154,7 @@
             <Control type="ScriptComboBox" id="SpreadDirMode3" value="1.0"/>
             <Control type="ScriptComboBox" id="GrainDirMode3" value="1.0"/>
             <Control type="ScriptSlider" id="Jitter3" value="0.0"/>
+            <Control type="ScriptSlider" id="Spawn4" value="0.0"/>
             <Control type="ScriptSlider" id="Dense3" value="1.0"/>
             <Control type="ScriptSlider" id="WindowTempo3" value="0.0"/>
             <Control type="ScriptSlider" id="Diff3" value="1.0"/>
@@ -202,7 +203,6 @@
             <Control type="ScriptComboBox" id="PitchMode4" value="1.0"/>
             <Control type="ScriptSlider" id="PitchTempo4" value="0.0"/>
             <Control type="ScriptSlider" id="PitchDiv4" value="0.0"/>
-            <Control type="ScriptSlider" id="Spawn4" value="0.0"/>
             <Control type="ScriptSlider" id="Spawn3" value="0.0"/>
             <Control type="ScriptComboBox" id="SpreadDirMode4" value="1.0"/>
             <Control type="ScriptComboBox" id="GrainDirMode4" value="1.0"/>
@@ -1286,7 +1286,7 @@
             <Processor Type="ChannelFilter" ID="Filter1" Bypassed="1">
               <ChildProcessors/>
               <Content>
-                <Control type="ScriptSlider" id="channelNumber" value="0.0"/>
+                <Control type="ScriptSlider" id="channelNumber" value="1.0"/>
                 <Control type="ScriptSlider" id="mpeStart" value="0.0"/>
                 <Control type="ScriptSlider" id="mpeEnd" value="16.0"/>
               </Content>
@@ -1590,7 +1590,7 @@
             <Processor Type="ChannelFilter" ID="Filter2" Bypassed="1">
               <ChildProcessors/>
               <Content>
-                <Control type="ScriptSlider" id="channelNumber" value="0.0"/>
+                <Control type="ScriptSlider" id="channelNumber" value="2.0"/>
                 <Control type="ScriptSlider" id="mpeStart" value="0.0"/>
                 <Control type="ScriptSlider" id="mpeEnd" value="16.0"/>
               </Content>
@@ -1892,7 +1892,7 @@
             <Processor Type="ChannelFilter" ID="Filter3" Bypassed="1">
               <ChildProcessors/>
               <Content>
-                <Control type="ScriptSlider" id="channelNumber" value="0.0"/>
+                <Control type="ScriptSlider" id="channelNumber" value="3.0"/>
                 <Control type="ScriptSlider" id="mpeStart" value="0.0"/>
                 <Control type="ScriptSlider" id="mpeEnd" value="16.0"/>
               </Content>
@@ -2193,7 +2193,7 @@
             <Processor Type="ChannelFilter" ID="Filter4" Bypassed="1">
               <ChildProcessors/>
               <Content>
-                <Control type="ScriptSlider" id="channelNumber" value="0.0"/>
+                <Control type="ScriptSlider" id="channelNumber" value="4.0"/>
                 <Control type="ScriptSlider" id="mpeStart" value="0.0"/>
                 <Control type="ScriptSlider" id="mpeEnd" value="16.0"/>
               </Content>

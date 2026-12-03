@@ -46,12 +46,12 @@ namespace EventIdStack
             {
                 d[0] = eventId;
                 d[1] = value;
-                return;
+                return true;
             }
         }
         
-        // Full...
-        Console.assertTrue(false);
+        // Refuse notes whose eventual note-off cannot be paired safely.
+        return false;
     }
     
     /** Returns the value for the given eventID and
@@ -68,8 +68,17 @@ namespace EventIdStack
             }
         }
         
-        // Can't find it...
-        Console.assertTrue(false);
+        // A note-off can arrive after a panic or playback-mode change.
+        return 0;
+    }
+
+    inline function clear(data)
+    {
+        for (d in data)
+        {
+            d[0] = -1;
+            d[1] = 0;
+        }
     }
 }
 

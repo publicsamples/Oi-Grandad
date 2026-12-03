@@ -384,9 +384,9 @@
           <Component type="ScriptLabel" id="ParamLabel199" x="162" y="72" textColour="4280884766"
                      width="70" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain1"
                      fontStyle="Regular" fontSize="15.0" text="SCATTER" alignment="left"/>
-          <Component type="ScriptSlider" id="Jitter1" x="165" y="14" parentComponent="VoiceGrain1"
+          <Component type="ScriptSlider" id="Jitter1" x="165" y="20" parentComponent="VoiceGrain1"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular1"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular1"
                      parameterId="Scatter" showValuePopup="Below" bgColour="4294951129"
                      isPluginParameter="1" pluginParameterName="Voice 1: Scatter "
                      matrixTargetId="Voice_1_GrainDensity"/>
@@ -397,9 +397,9 @@
           <Component type="ScriptLabel" id="DenseLabel1" x="243" y="72" textColour="4280884766"
                      width="40" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain1"
                      fontStyle="Regular" fontSize="15.0" text="MIX" alignment="left"/>
-          <Component type="ScriptSlider" id="Dense1" x="230" y="14" parentComponent="VoiceGrain1"
+          <Component type="ScriptSlider" id="Dense1" x="239" y="20" parentComponent="VoiceGrain1"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular1"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular1"
                      parameterId="GrainMix" showValuePopup="Below" bgColour="4289497029"
                      isPluginParameter="1" pluginParameterName="Voice 1: Density"
                      defaultValue="1.0" matrixTargetId="Voice_1_GrainMix" itemColour2="4211081216"/>
@@ -438,9 +438,9 @@
                      processorId="Granular1" parameterId="Diffusion" itemColour2="4279308561"
                      bgColour="11306949" itemColour="4293781205" textColour="4293781205"
                      pluginParameterName="Voice 1: Diffusion" isPluginParameter="1"/>
-          <Component type="ScriptSlider" id="grainsize1" x="12" y="15" parentComponent="VoiceGrain1"
+          <Component type="ScriptSlider" id="grainsize1" x="15" y="20" parentComponent="VoiceGrain1"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Voice_1_GrainMs"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Voice_1_GrainMs"
                      useUndoManager="1" isPluginParameter="1" pluginParameterName="Voice 1: Grain Size"
                      showValuePopup="Below" parameterId="Value" middlePosition="100.0"
                      itemColour="4291863459" bgColour="4290759931" textColour="4278190080"
@@ -964,9 +964,9 @@
           <Component type="ScriptLabel" id="ParamLabel1199" x="162" y="72" textColour="4280884766"
                      width="70" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain2"
                      fontStyle="Regular" fontSize="15.0" text="SCATTER" alignment="left"/>
-          <Component type="ScriptSlider" id="Jitter2" x="165" y="14" parentComponent="VoiceGrain2"
+          <Component type="ScriptSlider" id="Jitter2" x="165" y="20" parentComponent="VoiceGrain2"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular2"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular2"
                      parameterId="Scatter" showValuePopup="Below" bgColour="4294951129"
                      isPluginParameter="1" pluginParameterName="Voice 2: Scatter "
                      matrixTargetId="Voice_2_GrainDensity"/>
@@ -977,9 +977,9 @@
           <Component type="ScriptLabel" id="DenseLabel2" x="243" y="72" textColour="4280884766"
                      width="40" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain2"
                      fontStyle="Regular" fontSize="15.0" text="MIX" alignment="left"/>
-          <Component type="ScriptSlider" id="Dense2" x="230" y="14" parentComponent="VoiceGrain2"
+          <Component type="ScriptSlider" id="Dense2" x="239" y="20" parentComponent="VoiceGrain2"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular2"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular2"
                      parameterId="GrainMix" showValuePopup="Below" bgColour="4289497029"
                      isPluginParameter="1" pluginParameterName="Voice 2: Density"
                      defaultValue="1.0" matrixTargetId="Voice_2_GrainMix"/>
@@ -1018,9 +1018,9 @@
                      processorId="Granular2" parameterId="Diffusion" itemColour2="4279308561"
                      bgColour="11306949" itemColour="4293781205" textColour="4293781205"
                      pluginParameterName="Voice 2: Diffusion" isPluginParameter="1"/>
-          <Component type="ScriptSlider" id="grainsize2" x="12" y="15" parentComponent="VoiceGrain2"
+          <Component type="ScriptSlider" id="grainsize2" x="15" y="20" parentComponent="VoiceGrain2"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Voice_2_GrainMs"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Voice_2_GrainMs"
                      useUndoManager="1" isPluginParameter="1" pluginParameterName="Voice 2: Grain Size"
                      showValuePopup="Below" parameterId="Value" middlePosition="100.0"
                      itemColour="4291863459" bgColour="4290759931" textColour="4278190080"
@@ -1512,12 +1512,19 @@
           <Component type="ScriptLabel" id="ParamLabel2199" x="162" y="72" textColour="4280884766"
                      width="70" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain3"
                      fontStyle="Regular" fontSize="15.0" text="SCATTER" alignment="left"/>
-          <Component type="ScriptSlider" id="Jitter3" x="165" y="14" parentComponent="VoiceGrain3"
+          <Component type="ScriptSlider" id="Jitter3" x="165" y="20" parentComponent="VoiceGrain3"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular3"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular3"
                      parameterId="Scatter" showValuePopup="Below" bgColour="4294951129"
                      isPluginParameter="1" pluginParameterName="Voice 3: Scatter "
                      matrixTargetId="Voice_3_GrainDensity"/>
+          <Component type="ScriptSlider" id="Spawn4" x="215" y="54" parentComponent="VoiceGrain3"
+                     filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
+                     scaleFactor="0.1099999994039536" width="20" height="20" processorId="Granular3"
+                     parameterId="Respawn" showValuePopup="Below" bgColour="11306949"
+                     isPluginParameter="1" pluginParameterName="Voice_3_Scatter_Respawn"
+                     defaultValue="1.0" matrixTargetId="Voice_3_Scatter_Respawn" textColour="4278190080"
+                     itemColour2="4279308561" itemColour="4278190080"/>
           <Component type="ScriptLabel" id="ParamLabel2200" x="381" y="69" textColour="4280884766"
                      width="40" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain3"
                      fontStyle="Regular" fontSize="15.0" text="mod" alignment="left"
@@ -1525,9 +1532,9 @@
           <Component type="ScriptLabel" id="DenseLabel3" x="243" y="72" textColour="4280884766"
                      width="40" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain3"
                      fontStyle="Regular" fontSize="15.0" text="MIX" alignment="left"/>
-          <Component type="ScriptSlider" id="Dense3" x="230" y="14" parentComponent="VoiceGrain3"
+          <Component type="ScriptSlider" id="Dense3" x="239" y="20" parentComponent="VoiceGrain3"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular3"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular3"
                      parameterId="GrainMix" showValuePopup="Below" bgColour="4289497029"
                      isPluginParameter="1" pluginParameterName="Voice 3: Density"
                      defaultValue="1.0" matrixTargetId="Voice_3_GrainMix"/>
@@ -1566,9 +1573,9 @@
                      processorId="Granular3" parameterId="Diffusion" itemColour2="4279308561"
                      bgColour="11306949" itemColour="4293781205" textColour="4293781205"
                      pluginParameterName="Voice 3: Diffusion" isPluginParameter="1"/>
-          <Component type="ScriptSlider" id="grainsize3" x="12" y="15" parentComponent="VoiceGrain3"
+          <Component type="ScriptSlider" id="grainsize3" x="15" y="20" parentComponent="VoiceGrain3"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Voice_3_GrainMs"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Voice_3_GrainMs"
                      useUndoManager="1" isPluginParameter="1" pluginParameterName="Voice 3: Grain Size"
                      showValuePopup="Below" parameterId="Value" middlePosition="100.0"
                      itemColour="4291863459" bgColour="4290759931" textColour="4278190080"
@@ -2044,13 +2051,6 @@
         <Component type="ScriptPanel" id="VoiceGrain4" x="9" y="226" width="390"
                    height="95" parentComponent="Grain4" borderRadius="0.0" itemColour="4293781205"
                    itemColour2="4293781205" textColour="268435456">
-          <Component type="ScriptSlider" id="Spawn4" x="215" y="54" parentComponent="VoiceGrain4"
-                     filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1099999994039536" width="20" height="20" processorId="Granular3"
-                     parameterId="Respawn" showValuePopup="Below" bgColour="11306949"
-                     isPluginParameter="1" pluginParameterName="Voice_3_Scatter_Respawn"
-                     defaultValue="1.0" matrixTargetId="Voice_3_Scatter_Respawn" textColour="4278190080"
-                     itemColour2="4279308561" itemColour="4278190080"/>
           <Component type="ScriptSlider" id="Spawn3" x="215" y="54" parentComponent="VoiceGrain4"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                      scaleFactor="0.1099999994039536" width="20" height="20" processorId="Granular4"
@@ -2069,9 +2069,9 @@
           <Component type="ScriptLabel" id="ParamLabel3199" x="162" y="72" textColour="4280884766"
                      width="70" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain4"
                      fontStyle="Regular" fontSize="15.0" text="SCATTER" alignment="left"/>
-          <Component type="ScriptSlider" id="Jitter4" x="165" y="14" parentComponent="VoiceGrain4"
+          <Component type="ScriptSlider" id="Jitter4" x="165" y="20" parentComponent="VoiceGrain4"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular4"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular4"
                      parameterId="Scatter" showValuePopup="Below" bgColour="4294951129"
                      isPluginParameter="1" pluginParameterName="Voice 4: Scatter "
                      matrixTargetId="Voice_4_GrainDensity"/>
@@ -2082,9 +2082,9 @@
           <Component type="ScriptLabel" id="DenseLabel4" x="243" y="72" textColour="4280884766"
                      width="40" height="20" fontName="Montserrat" editable="0" parentComponent="VoiceGrain4"
                      fontStyle="Regular" fontSize="15.0" text="MIX" alignment="left"/>
-          <Component type="ScriptSlider" id="Dense4" x="230" y="14" parentComponent="VoiceGrain4"
+          <Component type="ScriptSlider" id="Dense4" x="239" y="20" parentComponent="VoiceGrain4"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Granular4"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Granular4"
                      parameterId="GrainMix" showValuePopup="Below" bgColour="4289497029"
                      isPluginParameter="1" pluginParameterName="Voice 4: Density"
                      defaultValue="1.0" matrixTargetId="Voice_4_GrainMix"/>
@@ -2129,9 +2129,9 @@
           <Component type="ScriptLabel" id="DenseLabel3006" x="341" y="34" textColour="4280884766"
                      width="50" height="10" fontName="Montserrat" editable="0" parentComponent="VoiceGrain4"
                      fontStyle="Regular" fontSize="15.0" text="DIFF" alignment="left"/>
-          <Component type="ScriptSlider" id="grainsize4" x="12" y="15" parentComponent="VoiceGrain4"
+          <Component type="ScriptSlider" id="grainsize4" x="15" y="20" parentComponent="VoiceGrain4"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
-                     scaleFactor="0.1800000071525574" width="60" height="60" processorId="Voice_4_GrainMs"
+                     scaleFactor="0.1800000071525574" width="50" height="50" processorId="Voice_4_GrainMs"
                      useUndoManager="1" isPluginParameter="1" pluginParameterName="Voice 4: Grain Size"
                      showValuePopup="Below" parameterId="Value" middlePosition="100.0"
                      itemColour="4291863459" bgColour="4290759931" textColour="4278190080"

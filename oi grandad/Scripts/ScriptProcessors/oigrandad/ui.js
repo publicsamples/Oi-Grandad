@@ -238,8 +238,28 @@ const var VOICE1 = Content.getComponent("VOICE1");
 const var VOICE2 = Content.getComponent("VOICE2");
 const var VOICE3 = Content.getComponent("VOICE3");
 
+const var VoiceNumber = Content.getComponent("VoiceNumber");
+
+inline function showRoundRobinVoice(channel)
+{
+	local led = 0;
+	for (led = 0; led < RrLeds.length; led++)
+		RrLeds[led].setValue(channel == led + 1);
+}
+
+inline function resetRoundRobin()
+{
+	// Routing changes must not leave held notes behind a newly enabled filter.
+	Engine.allNotesOff();
+	EventIdStack.clear(noteOnChannels);
+	rrIndex = 0;
+	showRoundRobinVoice(0);
+}
+
 inline function onVoiceNumberControl(component, value)
 {
+	if (Playback.getValue() == 2)
+		resetRoundRobin();
 	
 	Hold.setValue(0);
 
@@ -319,6 +339,9 @@ Content.getComponent("Poly").setControlCallback(onPolyControl);
 
 inline function onPlaybackControl(component, value)
 {
+	resetRoundRobin();
+	Hold.setValue(0);
+
 	//standard
 	if(value == 1)
 	{
@@ -341,6 +364,11 @@ inline function onPlaybackControl(component, value)
 	{
 	XFcont.showControl(0); 
 	LedPanel.showControl(1); 
+	// Reapply the channels when entering RR: old project states save zero.
+	Filter1.setAttribute(Filter1.channelNumber, 1);
+	Filter2.setAttribute(Filter2.channelNumber, 2);
+	Filter3.setAttribute(Filter3.channelNumber, 3);
+	Filter4.setAttribute(Filter4.channelNumber, 4);
 	xf1.setBypassed(1);
 	xf2.setBypassed(1);
 	xf3.setBypassed(1);
@@ -714,36 +742,43 @@ ModulationMatrix.setPaintRoutine(function(g)
 
 function onNoteOn()
 {
-// the index is zero based like everything else in good
-	// programming, so we need to add one to get the actual
-	// channel number
-	var d = rrIndex+1;
-	
-	
-	// Store the value in the MIDIList for the note on
-	EventIdStack.push(noteOnChannels, Message.getEventId(), d);
-	Console.print(d);
-for (i = 1; i < RrLed.length; i++)
-	        RrLed[i].setValue(d - 0 == i);
-	Message.setChannel(d);
-	
-	
-	
-	// Cycle through the round robin amount
-	if(rrIndex++ >= 3)
-	    rrIndex = 0;
+	if (Playback.getValue() != 2)
+		return;
+
+	var voiceCount = Math.max(1, Math.min(4, VoiceNumber.getValue()));
+	if (rrIndex >= voiceCount)
+		rrIndex = 0;
+
+	var channel = rrIndex + 1;
+	if (!EventIdStack.push(noteOnChannels, Message.getEventId(), channel))
+	{
+		Message.ignoreEvent(true);
+		return;
+	}
+
+	Message.setChannel(channel);
+	showRoundRobinVoice(channel);
+	rrIndex++;
+	if (rrIndex >= voiceCount)
+		rrIndex = 0;
 
 }
  
 function onNoteOff()
 {
-    var c = EventIdStack.pop(noteOnChannels, Message.getEventId());
-	Message.setChannel(c);
+	if (Playback.getValue() != 2)
+		return;
+
+	var channel = EventIdStack.pop(noteOnChannels, Message.getEventId());
+	if (channel > 0)
+		Message.setChannel(channel);
    
 }
  function onController()
 {
-	
+	if (Playback.getValue() == 2 &&
+		(Message.getControllerNumber() == 120 || Message.getControllerNumber() == 123))
+		resetRoundRobin();
 }
  function onTimer()
 {

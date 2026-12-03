@@ -282,7 +282,8 @@ const var RrLeds =[];
 
 for (i = 0; i < 4; i++)
 {
-    RrLeds[i] = Content.getComponent("RrLed"+(i)).setLocalLookAndFeel(LAF_Button);
+    RrLeds[i] = Content.getComponent("RrLed"+(i));
+    RrLeds[i].setLocalLookAndFeel(LAF_Button);
 
 }
 
