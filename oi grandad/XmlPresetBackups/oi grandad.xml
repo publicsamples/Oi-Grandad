@@ -19,7 +19,7 @@
             <Control type="ScriptSlider" id="decay0" value="40000.0"/>
             <Control type="ScriptSlider" id="sustain0" value="0.0"/>
             <Control type="ScriptSlider" id="release0" value="1141.170043945312"/>
-            <Control type="ScriptSlider" id="Vol0" value="0.6299999952316284"/>
+            <Control type="ScriptSlider" id="Vol0" value="0.7099999785423279"/>
             <Control type="ScriptSlider" id="spread" value="0.6200000047683716"/>
             <Control type="ScriptSlider" id="pan0" value="0.0"/>
             <Control type="ScriptSlider" id="PolyMix1" value="0.5400000214576721"/>
@@ -40,24 +40,24 @@
             <Control type="ScriptSlider" id="MultPosC1" value="0.0"/>
             <Control type="ScriptSlider" id="MultPosD1" value="0.0"/>
             <Control type="ScriptComboBox" id="StgSel1" value="1.0"/>
-            <Control type="ScriptSlider" id="det" value="0.4000000059604645"/>
-            <Control type="ScriptSlider" id="Glide1" value="0.4900000095367432"/>
-            <Control type="ScriptSlider" id="pitch" value="0.7000001668930054"/>
+            <Control type="ScriptSlider" id="det" value="0.0"/>
+            <Control type="ScriptSlider" id="Glide1" value="0.0"/>
+            <Control type="ScriptSlider" id="pitch" value="1.788139343261719e-7"/>
             <Control type="ScriptButton" id="PtichSync1" value="0.0"/>
             <Control type="ScriptComboBox" id="PitchMode1" value="1.0"/>
             <Control type="ScriptSlider" id="PitchTempo1" value="0.0"/>
             <Control type="ScriptSlider" id="PitchDiv1" value="16.0"/>
             <Control type="ScriptComboBox" id="SpreadDirMode1" value="2.0"/>
             <Control type="ScriptComboBox" id="GrainDirMode1" value="1.0"/>
-            <Control type="ScriptSlider" id="Jitter1" value="0.5299999713897705"/>
-            <Control type="ScriptSlider" id="Dense1" value="1.0"/>
-            <Control type="ScriptSlider" id="WindowTempo1" value="0.5717968940734863"/>
-            <Control type="ScriptSlider" id="Diff1" value="0.9300000071525574"/>
-            <Control type="ScriptSlider" id="Respawn1" value="0.7900000214576721"/>
-            <Control type="ScriptSlider" id="grainsize1" value="7.0"/>
+            <Control type="ScriptSlider" id="Jitter1" value="0.8500000238418579"/>
+            <Control type="ScriptSlider" id="Dense1" value="0.3899999856948853"/>
+            <Control type="ScriptSlider" id="WindowTempo1" value="0.0"/>
+            <Control type="ScriptSlider" id="Diff1" value="0.0"/>
+            <Control type="ScriptSlider" id="Respawn1" value="0.0"/>
+            <Control type="ScriptSlider" id="grainsize1" value="115.0"/>
             <Control type="ScriptSlider" id="graintempo1" value="1.0"/>
             <Control type="ScriptSlider" id="graindiv1" value="1.0"/>
-            <Control type="ScriptSlider" id="GrainDir1" value="1.0"/>
+            <Control type="ScriptSlider" id="GrainDir1" value="3.0"/>
             <Control type="ScriptButton" id="GrainSync1" value="0.0"/>
             <Control type="ScriptButton" id="GrainXf1" value="0.0"/>
             <Control type="ScriptSlider" id="Spawn1" value="0.0"/>
@@ -218,7 +218,7 @@
             <Control type="ScriptButton" id="GrainSync4" value="0.0"/>
             <Control type="ScriptButton" id="GrainXf4" value="0.0"/>
             <Control type="ScriptButton" id="PowerBtn4" value="0.0"/>
-            <Control type="ScriptSlider" id="Attack" value="2.099999904632568"/>
+            <Control type="ScriptSlider" id="Attack" value="4.167155742645264"/>
             <Control type="ScriptSlider" id="MakeUp" value="23.20000076293945"/>
             <Control type="ScriptSlider" id="Thresh" value="-2.399999618530273"/>
             <Control type="ScriptSlider" id="Release" value="0.0"/>
@@ -227,12 +227,12 @@
             <Control type="ScriptComboBox" id="XfMode5" value="1.0"/>
             <Control type="ScriptSlider" id="Macro1" value="0.0"/>
             <Control type="ScriptSlider" id="Macro2" value="0.0"/>
-            <Control type="ScriptSlider" id="Macro3" value="0.0"/>
+            <Control type="ScriptSlider" id="Macro3" value="0.00146484375"/>
             <Control type="ScriptSlider" id="Macro4" value="0.0"/>
             <Control type="ScriptSlider" id="Macro5" value="0.0"/>
             <Control type="ScriptSlider" id="Macro6" value="0.0"/>
-            <Control type="ScriptSlider" id="Macro7" value="0.0"/>
-            <Control type="ScriptSlider" id="Macro8" value="0.0"/>
+            <Control type="ScriptSlider" id="Macro7" value="0.008496093563735485"/>
+            <Control type="ScriptSlider" id="Macro8" value="0.00146484375"/>
             <Control type="ScriptComboBox" id="XfMode6" value="1.0"/>
             <Control type="ScriptComboBox" id="XfMode7" value="1.0"/>
             <Control type="ScriptComboBox" id="XfMode8" value="1.0"/>
@@ -706,8 +706,8 @@
             <Control type="ScriptSlider" id="RandMax68" value="0.0"/>
             <Control type="ScriptButton" id="RandLock68" value="0.0"/>
             <Control type="ScriptComboBox" id="MidiNote" value="42.0"/>
-            <Control type="ScriptSlider" id="FinVol1" value="-8.69999885559082"/>
-            <Control type="ScriptSlider" id="FinVol2" value="-100.0"/>
+            <Control type="ScriptSlider" id="FinVol1" value="0.0"/>
+            <Control type="ScriptSlider" id="FinVol2" value="0.0"/>
             <Control type="ScriptSlider" id="FinVol3" value="0.0"/>
             <Control type="ScriptSlider" id="FinVol4" value="0.0"/>
             <Control type="ScriptSlider" id="MasterVol" value="12.0"/>
@@ -864,7 +864,7 @@
               <ChildProcessors/>
             </Processor>
             <Processor Type="HardcodedTimevariantModulator" ID="MACRO3" Bypassed="0"
-                       Intensity="1.0" Bipolar="0" Network="MacroMod" macro="0.0">
+                       Intensity="1.0" Bipolar="0" Network="MacroMod" macro="0.00146484375">
               <ChildProcessors/>
             </Processor>
             <Processor Type="HardcodedTimevariantModulator" ID="MACRO4" Bypassed="0"
@@ -872,11 +872,11 @@
               <ChildProcessors/>
             </Processor>
             <Processor Type="HardcodedTimevariantModulator" ID="MACRO5" Bypassed="0"
-                       Intensity="1.0" Bipolar="0" Network="MacroMod" macro="0.0">
+                       Intensity="1.0" Bipolar="0" Network="MacroMod" macro="0.008496093563735485">
               <ChildProcessors/>
             </Processor>
             <Processor Type="HardcodedTimevariantModulator" ID="MACRO6" Bypassed="0"
-                       Intensity="1.0" Bipolar="0" Network="MacroMod" macro="0.0">
+                       Intensity="1.0" Bipolar="0" Network="MacroMod" macro="0.00146484375">
               <ChildProcessors/>
             </Processor>
             <Processor Type="HardcodedTimevariantModulator" ID="MACRO7" Bypassed="0"
@@ -1265,17 +1265,16 @@
     <Processor Type="HardcodedSynth" ID="Granular1" Bypassed="0" Gain="1.0"
                Balance="0.0" VoiceLimit="2.0" KillFadeTime="20.0" IconColour="0"
                Network="MatrixTest2" Scrub="0.0" GrainSize="433.048583984375"
-               GrainMix="1.0" Scatter="0.5299999713897705" WindowShape="0.5717968940734863"
-               PanSpread="0.6200000047683716" PitchMode="1.0" PitchSpread="0.4000000059604645"
-               MaxGrains="16.0" ScrubMode="0.0" ScrubBlend="0.0" Direction="1.0"
+               GrainMix="0.3899999856948853" Scatter="0.8500000238418579" WindowShape="0.0"
+               PanSpread="0.6200000047683716" PitchMode="1.0" PitchSpread="0.0"
+               MaxGrains="16.0" ScrubMode="0.0" ScrubBlend="0.0" Direction="3.0"
                ScrubB="0.5199999809265137" ScrubC="0.0" ScrubD="0.0" TransportMode="1.0"
                ModOut1="0.0" FxMix="0.5400000214576721" FxMode="1.0" FxMeta1="0.0"
-               Resonance="1.0" ModOut2="0.0" Pan="0.0" Vol="0.6299999952316284"
-               GrainSync="0.0" GrainDiv="1.0" GrainTempo="1.0" PitchDivide="16.0"
-               PitchTempo="0.0" Respawn="0.0" Diffusion="0.7900000214576721"
-               PitchSync="0.0" Glide="0.4900000095367432" PhaseScatterShape="2.0"
-               GrainTravelShape="1.0" BloomOn="0.9300000071525574" BloomDiv="1.0"
-               IndOut="0.0">
+               Resonance="1.0" ModOut2="0.0" Pan="0.0" GrainSync="0.0" GrainDiv="1.0"
+               GrainTempo="1.0" PitchDivide="16.0" PitchTempo="0.0" Respawn="0.0"
+               Diffusion="0.0" PitchSync="0.0" Glide="0.0" PhaseScatterShape="2.0"
+               GrainTravelShape="1.0" BloomOn="0.0" BloomDiv="1.0" IndOut="0.0"
+               Vol="0.7099999785423279">
       <ChildProcessors>
         <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
           <ChildProcessors>
@@ -1323,7 +1322,7 @@
         <Processor Type="ModulatorChain" ID="PitchModulation" Bypassed="0" Intensity="0.0">
           <ChildProcessors>
             <Processor Type="MatrixModulator" ID="Voice_1_Pitch" Bypassed="0" Monophonic="0.0"
-                       Retrigger="1.0" Bipolar="1" Intensity="1.0" CustomId="" Value="0.7000001668930054"
+                       Retrigger="1.0" Bipolar="1" Intensity="1.0" CustomId="" Value="1.788139343261719e-7"
                        SmoothingTime="1.600000023841858">
               <ChildProcessors/>
               <ValueRange>
@@ -1366,13 +1365,13 @@
               </ChildProcessors>
               <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
             </Processor>
-            <Processor Type="SimpleGain" ID="Simple Gain1" Bypassed="0" Gain="-8.69999885559082"
-                       Delay="0.0" Width="100.0" Balance="0.0" InvertPolarity="0.0">
+            <Processor Type="SimpleGain" ID="Simple Gain1" Bypassed="0" Gain="0.0" Delay="0.0"
+                       Width="100.0" Balance="0.0" InvertPolarity="0.0">
               <ChildProcessors>
                 <Processor Type="ModulatorChain" ID="Gain Modulation" Bypassed="0" Intensity="1.0">
                   <ChildProcessors>
                     <Processor Type="MatrixModulator" ID="Voice_1_Volume" Bypassed="1" Monophonic="1.0"
-                               Retrigger="0.0" Intensity="1.0" CustomId="" Value="0.6299999952316284"
+                               Retrigger="0.0" Intensity="1.0" CustomId="" Value="0.7099999785423279"
                                SmoothingTime="50.0">
                       <ChildProcessors/>
                       <ValueRange>
@@ -1468,7 +1467,7 @@
           <ChildProcessors>
             <Processor Type="MatrixModulator" ID="Voice_1_GrainMs" Bypassed="0" Monophonic="0.0"
                        Retrigger="1.0" ModulationMode="0" Intensity="1.0" CustomId=""
-                       Value="7.0" SmoothingTime="50.0">
+                       Value="115.0" SmoothingTime="50.0">
               <ChildProcessors/>
               <ValueRange>
                 <InputRange min="1.0" max="500.0" Inverted="0" stepSize="0.0" TextConverter="Time"/>
@@ -1562,7 +1561,7 @@
       </ChildProcessors>
       <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
       <SliderPacks>
-        <SliderPack EmbeddedData="32............................RgquO...f9......"/>
+        <SliderPack EmbeddedData="32....................................f9......"/>
       </SliderPacks>
       <AudioFiles>
         <AudioFile EmbeddedData="" MinValue="0" MaxValue="0"/>
@@ -1576,10 +1575,10 @@
                ScrubMode="0.0" ScrubBlend="0.0" Direction="0.0" ScrubB="0.5199999809265137"
                ScrubC="0.0" ScrubD="0.0" TransportMode="1.0" ModOut1="1.0" FxMix="0.0"
                FxMode="1.0" FxMeta1="0.0" Resonance="0.0" ModOut2="1.0" Pan="0.0"
-               Vol="0.6000000238418579" GrainSync="0.0" GrainDiv="1.0" GrainTempo="0.0"
-               PitchDivide="0.0" PitchTempo="0.0" Respawn="0.0" Diffusion="0.0"
-               PitchSync="0.0" Glide="0.0" PhaseScatterShape="1.0" GrainTravelShape="1.0"
-               BloomOn="1.0" BloomDiv="1.0" IndOut="1.0">
+               GrainSync="0.0" GrainDiv="1.0" GrainTempo="0.0" PitchDivide="0.0"
+               PitchTempo="0.0" Respawn="0.0" Diffusion="0.0" PitchSync="0.0"
+               Glide="0.0" PhaseScatterShape="1.0" GrainTravelShape="1.0" BloomOn="1.0"
+               BloomDiv="1.0" IndOut="1.0" Vol="0.6000000238418579">
       <ChildProcessors>
         <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
           <ChildProcessors>
@@ -1668,8 +1667,8 @@
               </ChildProcessors>
               <RoutingMatrix NumSourceChannels="2" Channel0="0" Send0="-1" Channel1="1" Send1="-1"/>
             </Processor>
-            <Processor Type="SimpleGain" ID="Simple Gain2" Bypassed="0" Gain="-100.0"
-                       Delay="0.0" Width="100.0" Balance="0.0" InvertPolarity="0.0">
+            <Processor Type="SimpleGain" ID="Simple Gain2" Bypassed="0" Gain="0.0" Delay="0.0"
+                       Width="100.0" Balance="0.0" InvertPolarity="0.0">
               <ChildProcessors>
                 <Processor Type="ModulatorChain" ID="Gain Modulation" Bypassed="0" Intensity="1.0">
                   <ChildProcessors>
@@ -1878,10 +1877,10 @@
                ScrubBlend="0.0" Direction="0.0" ScrubB="0.5199999809265137"
                ScrubC="0.0" ScrubD="0.0" TransportMode="1.0" ModOut1="2.0" FxMix="0.0"
                FxMode="1.0" FxMeta1="0.0" Resonance="0.0" ModOut2="2.0" Pan="0.0"
-               Vol="0.0" GrainSync="0.0" GrainDiv="1.0" GrainTempo="0.0" PitchDivide="0.0"
+               GrainSync="0.0" GrainDiv="1.0" GrainTempo="0.0" PitchDivide="0.0"
                PitchTempo="0.0" Respawn="0.0" Diffusion="0.0" PitchSync="0.0"
                Glide="0.0" PhaseScatterShape="1.0" GrainTravelShape="1.0" BloomOn="1.0"
-               BloomDiv="1.0" IndOut="2.0">
+               BloomDiv="1.0" IndOut="2.0" Vol="0.0">
       <ChildProcessors>
         <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
           <ChildProcessors>
@@ -2179,10 +2178,10 @@
                ScrubBlend="0.0" Direction="0.0" ScrubB="0.5199999809265137"
                ScrubC="0.0" ScrubD="0.0" TransportMode="1.0" ModOut1="3.0" FxMix="0.0"
                FxMode="1.0" FxMeta1="0.0" Resonance="0.0" ModOut2="3.0" Pan="0.0"
-               Vol="0.0" GrainSync="0.0" GrainDiv="1.0" GrainTempo="0.0" PitchDivide="0.0"
+               GrainSync="0.0" GrainDiv="1.0" GrainTempo="0.0" PitchDivide="0.0"
                PitchTempo="0.0" Respawn="0.0" Diffusion="0.0" PitchSync="0.0"
                Glide="0.0" PhaseScatterShape="1.0" GrainTravelShape="1.0" BloomOn="1.0"
-               BloomDiv="1.0" IndOut="3.0">
+               BloomDiv="1.0" IndOut="3.0" Vol="0.0">
       <ChildProcessors>
         <Processor Type="MidiProcessorChain" ID="Midi Processor" Bypassed="0">
           <ChildProcessors>

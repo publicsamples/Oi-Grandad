@@ -1,0 +1,228 @@
+{
+  "presets_checked": 58,
+  "presets_changed": 44,
+  "stage_packs_fixed": 528,
+  "pan_routes_changed_to_bipolar": 19,
+  "files": [
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Another Grace.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/ClimA.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 2
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/CreepMidler.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Four Stretch.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 2
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Further Goo.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/JJ.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 1
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Marimbob.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Muddy.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Not A Fish.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Passing Autumn.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Sacre.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/Tappers.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/chorgan.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 1
+    },
+    {
+      "file": "User Presets/Expansion/Drones & Ambient/mass.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/CastleGirls.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 1
+    },
+    {
+      "file": "User Presets/Expansion/FX/Dorky.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/Jinx.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/Scary.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/Siily.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/Soar.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/SweepTheBleep.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 4
+    },
+    {
+      "file": "User Presets/Expansion/FX/XF Bells.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 1
+    },
+    {
+      "file": "User Presets/Expansion/FX/aquantize.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/FX/sculpted.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/50bpmPls.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Balls of summer.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Better Than.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Broken but still moving.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Disco Grandad.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Groove.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Head Removal.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Holo.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Hoodlum.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Inseen2.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/Sky Freind.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Grooves/TreeGroove.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Pads/Birdlike.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Pads/Buttery.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 2
+    },
+    {
+      "file": "User Presets/Expansion/Pads/DFsweeper.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Pads/Distant.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    },
+    {
+      "file": "User Presets/Expansion/Pads/Fly.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 1
+    },
+    {
+      "file": "User Presets/Expansion/Pads/Licks.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 3
+    },
+    {
+      "file": "User Presets/Expansion/Pads/Peacock.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 1
+    },
+    {
+      "file": "User Presets/Expansion/Pads/TryToy.preset",
+      "stage_packs_fixed": 12,
+      "pan_routes_changed": 0
+    }
+  ]
+}

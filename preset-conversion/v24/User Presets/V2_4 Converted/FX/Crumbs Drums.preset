@@ -1,0 +1,733 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Preset Version="2.5.0">
+  <Content Processor="ui">
+    <Control type="ScriptSlider" id="PostMix1" value="0" />
+    <Control type="ScriptSlider" id="PostMeta2" value="0" />
+    <Control type="ScriptSlider" id="PostMeta1" value="0.5" />
+    <Control type="ScriptSlider" id="PostMeta3" value="0" />
+    <Control type="ScriptComboBox" id="PostMode1" value="1" />
+    <Control type="ScriptSlider" id="attack0" value="0" />
+    <Control type="ScriptSlider" id="decay0" value="20000" />
+    <Control type="ScriptSlider" id="sustain0" value="0" />
+    <Control type="ScriptSlider" id="release0" value="0" />
+    <Control type="ScriptSlider" id="Vol0" value="1" />
+    <Control type="ScriptSlider" id="spread" value="0" />
+    <Control type="ScriptSlider" id="pan0" value="-0.05000000075" />
+    <Control type="ScriptSlider" id="PolyMix1" value="0" />
+    <Control type="ScriptSlider" id="PolyMetaB1" value="0" />
+    <Control type="ScriptSlider" id="PolyMeta1" value="0.5" />
+    <Control type="ScriptComboBox" id="ResMode1" value="7" />
+    <Control type="ScriptComboBox" id="OutputSelector" value="1" />
+    <Control type="ScriptAudioWaveform" id="AudioWaveform" value="0.0" data="{AUDIO_FILES}Loops/Drums/break.wav" rangeStart="0" rangeEnd="1084235" />
+    <Control type="ScriptTable" id="PosIndicatorLaneA1" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneB1" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneC1" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneD1" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptComboBox" id="TransPort1" value="1" />
+    <Control type="ScriptComboBox" id="maxGrains1" value="2" />
+    <Control type="ScriptSlider" id="pos" value="0" />
+    <Control type="ScriptSlider" id="MultPosB1" value="0.200000003" />
+    <Control type="ScriptSlider" id="MultPosC1" value="0.5600000024" />
+    <Control type="ScriptSlider" id="MultPosD1" value="0.2800000012" />
+    <Control type="ScriptComboBox" id="StgSel1" value="1" />
+    <Control type="ScriptSlider" id="det" value="0" />
+    <Control type="ScriptSlider" id="Glide1" value="0" />
+    <Control type="ScriptSlider" id="pitch" value="1.788139343e-07" />
+    <Control type="ScriptButton" id="PtichSync1" value="0" />
+    <Control type="ScriptComboBox" id="PitchMode1" value="1" />
+    <Control type="ScriptSlider" id="PitchTempo1" value="0" />
+    <Control type="ScriptSlider" id="PitchDiv1" value="1" />
+    <Control type="ScriptComboBox" id="SpreadDirMode1" value="1" />
+    <Control type="ScriptComboBox" id="GrainDirMode1" value="1" />
+    <Control type="ScriptSlider" id="Jitter1" value="0" />
+    <Control type="ScriptSlider" id="Dense1" value="0" />
+    <Control type="ScriptSlider" id="WindowTempo1" value="0.4047968686" />
+    <Control type="ScriptSlider" id="Diff1" value="1" />
+    <Control type="ScriptSlider" id="Respawn1" value="0" />
+    <Control type="ScriptSlider" id="grainsize1" value="1" />
+    <Control type="ScriptSlider" id="graintempo1" value="17" />
+    <Control type="ScriptSlider" id="graindiv1" value="1" />
+    <Control type="ScriptSlider" id="GrainDir1" value="1" />
+    <Control type="ScriptButton" id="GrainSync1" value="0" />
+    <Control type="ScriptButton" id="GrainXf1" value="0" />
+    <Control type="ScriptSlider" id="Spawn1" value="1" />
+    <Control type="ScriptButton" id="PowerBtn1" value="0" />
+    <Control type="ScriptSlider" id="PostMix2" value="0" />
+    <Control type="ScriptSlider" id="PostMeta5" value="0" />
+    <Control type="ScriptSlider" id="PostMeta4" value="0.5" />
+    <Control type="ScriptSlider" id="PostMeta6" value="0" />
+    <Control type="ScriptComboBox" id="PostMode2" value="1" />
+    <Control type="ScriptSlider" id="attack1" value="0" />
+    <Control type="ScriptSlider" id="decay1" value="20000" />
+    <Control type="ScriptSlider" id="sustain1" value="0" />
+    <Control type="ScriptSlider" id="release1" value="1083" />
+    <Control type="ScriptSlider" id="Vol1" value="0.9399999976" />
+    <Control type="ScriptSlider" id="spread1" value="0.3799999952" />
+    <Control type="ScriptSlider" id="pan1" value="2.081668171e-17" />
+    <Control type="ScriptSlider" id="PolyMix2" value="0" />
+    <Control type="ScriptSlider" id="PolyMetaB2" value="0" />
+    <Control type="ScriptSlider" id="PolyMeta2" value="0.5" />
+    <Control type="ScriptComboBox" id="ResMode2" value="1" />
+    <Control type="ScriptComboBox" id="OutputSelector1" value="1" />
+    <Control type="ScriptAudioWaveform" id="AudioWaveform1" value="0.0" data="{AUDIO_FILES}Misc/Multis/MuxBeatLo1.wav" rangeStart="0" rangeEnd="736279" />
+    <Control type="ScriptTable" id="PosIndicatorLaneA2" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneB2" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneC2" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneD2" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptComboBox" id="TransPort2" value="1" />
+    <Control type="ScriptComboBox" id="maxGrains2" value="2" />
+    <Control type="ScriptSlider" id="pos1" value="0" />
+    <Control type="ScriptSlider" id="MultPosB2" value="0.7699999809" />
+    <Control type="ScriptSlider" id="MultPosC2" value="0.4399999976" />
+    <Control type="ScriptSlider" id="MultPosD2" value="0.8500000238" />
+    <Control type="ScriptComboBox" id="StgSel2" value="1" />
+    <Control type="ScriptSlider" id="det1" value="0" />
+    <Control type="ScriptSlider" id="Glide2" value="0" />
+    <Control type="ScriptSlider" id="pitch1" value="12" />
+    <Control type="ScriptButton" id="PtichSync2" value="0" />
+    <Control type="ScriptComboBox" id="PitchMode2" value="2" />
+    <Control type="ScriptSlider" id="PitchTempo2" value="0" />
+    <Control type="ScriptSlider" id="PitchDiv2" value="1" />
+    <Control type="ScriptSlider" id="Spawn2" value="1" />
+    <Control type="ScriptComboBox" id="SpreadDirMode2" value="1" />
+    <Control type="ScriptComboBox" id="GrainDirMode2" value="1" />
+    <Control type="ScriptSlider" id="Jitter2" value="0" />
+    <Control type="ScriptSlider" id="Dense2" value="0" />
+    <Control type="ScriptSlider" id="WindowTempo2" value="0.8170781136" />
+    <Control type="ScriptSlider" id="Diff2" value="1" />
+    <Control type="ScriptSlider" id="Respawn2" value="0" />
+    <Control type="ScriptSlider" id="grainsize2" value="118" />
+    <Control type="ScriptSlider" id="graintempo2" value="17" />
+    <Control type="ScriptSlider" id="graindiv2" value="1" />
+    <Control type="ScriptSlider" id="GrainDir2" value="1" />
+    <Control type="ScriptButton" id="GrainSync2" value="1" />
+    <Control type="ScriptButton" id="GrainXf2" value="1" />
+    <Control type="ScriptButton" id="PowerBtn2" value="0" />
+    <Control type="ScriptSlider" id="PostMix3" value="0" />
+    <Control type="ScriptSlider" id="PostMeta8" value="0" />
+    <Control type="ScriptSlider" id="PostMeta7" value="0.5" />
+    <Control type="ScriptSlider" id="PostMeta9" value="0" />
+    <Control type="ScriptComboBox" id="PostMode3" value="1" />
+    <Control type="ScriptSlider" id="attack2" value="1978.089966" />
+    <Control type="ScriptSlider" id="decay2" value="20000" />
+    <Control type="ScriptSlider" id="sustain2" value="0" />
+    <Control type="ScriptSlider" id="release2" value="2054.330078" />
+    <Control type="ScriptSlider" id="Vol2" value="0.4099999964" />
+    <Control type="ScriptSlider" id="spread2" value="0" />
+    <Control type="ScriptSlider" id="pan2" value="0" />
+    <Control type="ScriptSlider" id="PolyMix3" value="0" />
+    <Control type="ScriptSlider" id="PolyMetaB3" value="0" />
+    <Control type="ScriptSlider" id="PolyMeta3" value="0.5" />
+    <Control type="ScriptComboBox" id="ResMode3" value="1" />
+    <Control type="ScriptComboBox" id="OutputSelector2" value="1" />
+    <Control type="ScriptAudioWaveform" id="AudioWaveform2" value="0.0" data="{AUDIO_FILES}Noise &amp; Percussive/One shots/VD13.wav" rangeStart="0" rangeEnd="104640" />
+    <Control type="ScriptTable" id="PosIndicatorLaneA3" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneB3" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneC3" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneD3" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptComboBox" id="TransPort3" value="1" />
+    <Control type="ScriptComboBox" id="maxGrains3" value="2" />
+    <Control type="ScriptSlider" id="pos2" value="0.09000000358" />
+    <Control type="ScriptSlider" id="MultPosB3" value="0.7699999809" />
+    <Control type="ScriptSlider" id="MultPosC3" value="0.4399999976" />
+    <Control type="ScriptSlider" id="MultPosD3" value="0" />
+    <Control type="ScriptComboBox" id="StgSel3" value="2" />
+    <Control type="ScriptSlider" id="det2" value="0.1000000015" />
+    <Control type="ScriptSlider" id="Glide3" value="0" />
+    <Control type="ScriptSlider" id="pitch2" value="12" />
+    <Control type="ScriptButton" id="PtichSync3" value="0" />
+    <Control type="ScriptComboBox" id="PitchMode3" value="2" />
+    <Control type="ScriptSlider" id="PitchTempo3" value="4" />
+    <Control type="ScriptSlider" id="PitchDiv3" value="1" />
+    <Control type="ScriptComboBox" id="SpreadDirMode3" value="1" />
+    <Control type="ScriptComboBox" id="GrainDirMode3" value="1" />
+    <Control type="ScriptSlider" id="Jitter3" value="1" />
+    <Control type="ScriptSlider" id="Spawn4" value="1" />
+    <Control type="ScriptSlider" id="Dense3" value="1" />
+    <Control type="ScriptSlider" id="WindowTempo3" value="1" />
+    <Control type="ScriptSlider" id="Diff3" value="1" />
+    <Control type="ScriptSlider" id="Respawn3" value="0" />
+    <Control type="ScriptSlider" id="grainsize3" value="66" />
+    <Control type="ScriptSlider" id="graintempo3" value="1" />
+    <Control type="ScriptSlider" id="graindiv3" value="3" />
+    <Control type="ScriptSlider" id="GrainDir3" value="1" />
+    <Control type="ScriptButton" id="GrainSync3" value="1" />
+    <Control type="ScriptButton" id="GrainXf3" value="0" />
+    <Control type="ScriptButton" id="PowerBtn3" value="0" />
+    <Control type="ScriptSlider" id="PostMix4" value="0" />
+    <Control type="ScriptSlider" id="PostMeta11" value="0" />
+    <Control type="ScriptSlider" id="PostMeta10" value="0.5" />
+    <Control type="ScriptSlider" id="PostMeta12" value="0" />
+    <Control type="ScriptComboBox" id="PostMode4" value="1" />
+    <Control type="ScriptSlider" id="attack3" value="0" />
+    <Control type="ScriptSlider" id="decay3" value="20000" />
+    <Control type="ScriptSlider" id="sustain3" value="0" />
+    <Control type="ScriptSlider" id="release3" value="2054.330078" />
+    <Control type="ScriptSlider" id="Vol3" value="0.6399999857" />
+    <Control type="ScriptSlider" id="spread3" value="0" />
+    <Control type="ScriptSlider" id="pan3" value="0" />
+    <Control type="ScriptSlider" id="PolyMix4" value="0" />
+    <Control type="ScriptSlider" id="PolyMetaB4" value="0" />
+    <Control type="ScriptSlider" id="PolyMeta4" value="0.5" />
+    <Control type="ScriptComboBox" id="ResMode4" value="1" />
+    <Control type="ScriptComboBox" id="OutputSelector3" value="1" />
+    <Control type="ScriptAudioWaveform" id="AudioWaveform3" value="0.0" data="{AUDIO_FILES}Loops/Stems/1bnce=01.wav" rangeStart="0" rangeEnd="653617" />
+    <Control type="ScriptTable" id="PosIndicatorLaneA4" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneB4" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneC4" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="PosIndicatorLaneD4" value="0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptComboBox" id="TransPort4" value="1" />
+    <Control type="ScriptComboBox" id="maxGrains4" value="2" />
+    <Control type="ScriptSlider" id="pos3" value="0" />
+    <Control type="ScriptSlider" id="MultPosB4" value="0.7699999809" />
+    <Control type="ScriptSlider" id="MultPosC4" value="0.4399999976" />
+    <Control type="ScriptSlider" id="MultPosD4" value="0.8500000238" />
+    <Control type="ScriptComboBox" id="StgSel4" value="1" />
+    <Control type="ScriptSlider" id="det3" value="1" />
+    <Control type="ScriptSlider" id="Glide4" value="0" />
+    <Control type="ScriptSlider" id="pitch3" value="-12" />
+    <Control type="ScriptButton" id="PtichSync4" value="0" />
+    <Control type="ScriptComboBox" id="PitchMode4" value="2" />
+    <Control type="ScriptSlider" id="PitchTempo4" value="0" />
+    <Control type="ScriptSlider" id="PitchDiv4" value="1" />
+    <Control type="ScriptSlider" id="Spawn3" value="1" />
+    <Control type="ScriptComboBox" id="SpreadDirMode4" value="1" />
+    <Control type="ScriptComboBox" id="GrainDirMode4" value="1" />
+    <Control type="ScriptSlider" id="Jitter4" value="0" />
+    <Control type="ScriptSlider" id="Dense4" value="0.2599999905" />
+    <Control type="ScriptSlider" id="WindowTempo4" value="0.417437464" />
+    <Control type="ScriptSlider" id="Diff4" value="1" />
+    <Control type="ScriptSlider" id="Respawn4" value="0" />
+    <Control type="ScriptSlider" id="grainsize4" value="1" />
+    <Control type="ScriptSlider" id="graintempo4" value="17" />
+    <Control type="ScriptSlider" id="graindiv4" value="1" />
+    <Control type="ScriptSlider" id="GrainDir4" value="1" />
+    <Control type="ScriptButton" id="GrainSync4" value="0" />
+    <Control type="ScriptButton" id="GrainXf4" value="0" />
+    <Control type="ScriptButton" id="PowerBtn4" value="0" />
+    <Control type="ScriptSlider" id="Attack" value="2.099999905" />
+    <Control type="ScriptSlider" id="MakeUp" value="0" />
+    <Control type="ScriptSlider" id="Thresh" value="-30" />
+    <Control type="ScriptSlider" id="Release" value="0" />
+    <Control type="ScriptSlider" id="Ratio" value="50" />
+    <Control type="ScriptButton" id="CompPower" value="1" />
+    <Control type="ScriptComboBox" id="XfMode5" value="1" />
+    <Control type="ScriptSlider" id="Macro1" value="0" />
+    <Control type="ScriptSlider" id="Macro2" value="0" />
+    <Control type="ScriptSlider" id="Macro3" value="0" />
+    <Control type="ScriptSlider" id="Macro4" value="0" />
+    <Control type="ScriptSlider" id="Macro5" value="0" />
+    <Control type="ScriptSlider" id="Macro6" value="0" />
+    <Control type="ScriptSlider" id="Macro7" value="0" />
+    <Control type="ScriptSlider" id="Macro8" value="0" />
+    <Control type="ScriptComboBox" id="XfMode6" value="1" />
+    <Control type="ScriptComboBox" id="XfMode7" value="1" />
+    <Control type="ScriptComboBox" id="XfMode8" value="1" />
+    <Control type="ScriptComboBox" id="ModPage" value="3" />
+    <Control type="ScriptSliderPack" id="SliderPackA" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA1" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA2" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA3" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable1" value="0.0" data="36..........9C...vO...f+.....PcT3xO...f+.........vO" />
+    <Control type="ScriptTable" id="ScriptTableA2" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA3" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA4" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot1" value="0" />
+    <Control type="ScriptSlider" id="Div1" value="1" />
+    <Control type="ScriptSlider" id="tempo1" value="8" />
+    <Control type="ScriptButton" id="ModType1" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel1" value="2" />
+    <Control type="ScriptSlider" id="ExtTrig1" value="1" />
+    <Control type="ScriptSlider" id="Stage1" value="1" />
+    <Control type="ScriptSliderPack" id="TableVis1" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA4" value="15.0" data="64......XOJb6yLyLyOHEtN+.....vGEtlOJb8n9nYlY7CWOJrO.....zLyL6C.....ZlYF9....5C.....6QgK+." />
+    <Control type="ScriptSliderPack" id="SliderPackA5" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA6" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA7" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable2" value="0.0" data="60...............vO..............vO....+....9C1.cxOUUUY+.....P8t6tO...f+.........vO" />
+    <Control type="ScriptTable" id="ScriptTableA5" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA6" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA7" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot2" value="0" />
+    <Control type="ScriptSlider" id="Div2" value="1" />
+    <Control type="ScriptSlider" id="tempo2" value="2" />
+    <Control type="ScriptButton" id="ModType2" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel2" value="1" />
+    <Control type="ScriptSlider" id="Stage2" value="1" />
+    <Control type="ScriptSliderPack" id="TableVis2" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSlider" id="ExtTrig2" value="1" />
+    <Control type="ScriptSliderPack" id="SliderPackA8" value="15.0" data="64.rGEN935Qg4Sb8nnOZlYl9nv0i5yLyLqOb8nv9XOJb6yiBWuO35QA+T35Q7ilYlwOeT3J+vdT37CEtdzOHEtd+." />
+    <Control type="ScriptSliderPack" id="SliderPackA9" value="15.0" data="64.lYlI+zLyL7y0iBuOov0i9rGEt3iBWOJO.....PgqG8iT35wOT35A+zLyL6Sb8nnOJb8n7................." />
+    <Control type="ScriptSliderPack" id="SliderPackA10" value="0.0" data="64......zLyL2ilYloO................tdTH+LyLy5C...............fBWOpOlYlI+nYlY8C...vO......" />
+    <Control type="ScriptSliderPack" id="SliderPackA11" value="15.0" data="64.tdTX935Qg4SOJbsO6QgK+PgqG8iYlY1OrGEN+PgqG7CtdTfO35QA935Qg4ilYloO1iB29PgqG7yGEtxO...f+." />
+    <Control type="ScriptTable" id="ScriptTable3" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA8" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA9" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA10" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot3" value="0" />
+    <Control type="ScriptSlider" id="Div3" value="1" />
+    <Control type="ScriptSlider" id="tempo3" value="2" />
+    <Control type="ScriptButton" id="ModType3" value="1" />
+    <Control type="ScriptComboBox" id="TrigSel3" value="2" />
+    <Control type="ScriptSlider" id="ExtTrig3" value="1" />
+    <Control type="ScriptSlider" id="Stage3" value="4" />
+    <Control type="ScriptSlider" id="MorphMod3" value="0" />
+    <Control type="ScriptSliderPack" id="TableVis3" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA12" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA13" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA14" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA15" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable4" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA11" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA12" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA13" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot4" value="0" />
+    <Control type="ScriptSlider" id="Div4" value="8" />
+    <Control type="ScriptSlider" id="tempo4" value="0" />
+    <Control type="ScriptButton" id="ModType4" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel4" value="1" />
+    <Control type="ScriptSlider" id="ExtTrig4" value="1" />
+    <Control type="ScriptSlider" id="Stage4" value="1" />
+    <Control type="ScriptSlider" id="MorphMod4" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis4" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA16" value="7.0" data="64...............................................3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA17" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA18" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA19" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable5" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA14" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA15" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA16" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot5" value="0" />
+    <Control type="ScriptSlider" id="Div5" value="3" />
+    <Control type="ScriptSlider" id="tempo5" value="0" />
+    <Control type="ScriptButton" id="ModType5" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel5" value="2" />
+    <Control type="ScriptSlider" id="ExtTrig5" value="1" />
+    <Control type="ScriptSlider" id="Stage5" value="1" />
+    <Control type="ScriptSlider" id="MorphMod5" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis5" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA20" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA21" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA22" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA23" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable6" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA17" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA18" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA19" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot6" value="0" />
+    <Control type="ScriptSlider" id="Div6" value="4" />
+    <Control type="ScriptSlider" id="tempo6" value="0" />
+    <Control type="ScriptButton" id="ModType6" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel6" value="2" />
+    <Control type="ScriptSlider" id="ExtTrig6" value="1" />
+    <Control type="ScriptSlider" id="Stage6" value="1" />
+    <Control type="ScriptSlider" id="MorphMod6" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis6" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA24" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA25" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA26" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA27" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable7" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA20" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA21" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA22" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot7" value="0" />
+    <Control type="ScriptSlider" id="Div7" value="8" />
+    <Control type="ScriptSlider" id="tempo7" value="0" />
+    <Control type="ScriptButton" id="ModType7" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel7" value="2" />
+    <Control type="ScriptSlider" id="ExtTrig7" value="1" />
+    <Control type="ScriptSlider" id="Stage7" value="1" />
+    <Control type="ScriptSlider" id="MorphMod7" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis7" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA28" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA29" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA30" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA31" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable8" value="0.0" data="144...............vO..............vO.........9C...vOqppp8.........vOqppp8....8C...vOIhH59.........vOIhH59.........vOqppJ+HhHh7C...vOZlYN+....9C...vOMyLO+.........vOMyLa+DQDQ7C...vO...f+....9SlYlwO" />
+    <Control type="ScriptTable" id="ScriptTableA23" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA24" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA25" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot8" value="0" />
+    <Control type="ScriptSlider" id="Div8" value="1" />
+    <Control type="ScriptSlider" id="tempo8" value="2" />
+    <Control type="ScriptButton" id="ModType8" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel8" value="1" />
+    <Control type="ScriptSlider" id="ExtTrig8" value="1" />
+    <Control type="ScriptSlider" id="Stage8" value="1" />
+    <Control type="ScriptSlider" id="MorphMod8" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis8" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA32" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA33" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA34" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA35" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable9" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA26" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA27" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA28" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot9" value="0" />
+    <Control type="ScriptSlider" id="Div9" value="1" />
+    <Control type="ScriptSlider" id="tempo9" value="8" />
+    <Control type="ScriptButton" id="ModType9" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel9" value="1" />
+    <Control type="ScriptSlider" id="ExtTrig9" value="1" />
+    <Control type="ScriptSlider" id="Stage9" value="1" />
+    <Control type="ScriptSlider" id="MorphMod9" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis9" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA36" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA37" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA38" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA39" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable10" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA29" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA30" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA31" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot10" value="0" />
+    <Control type="ScriptSlider" id="Div10" value="1" />
+    <Control type="ScriptSlider" id="tempo10" value="14" />
+    <Control type="ScriptButton" id="ModType10" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel10" value="1" />
+    <Control type="ScriptSlider" id="ExtTrig10" value="1" />
+    <Control type="ScriptSlider" id="Stage10" value="1" />
+    <Control type="ScriptSlider" id="MorphMod10" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis10" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA40" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA41" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA42" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA43" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable11" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA32" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA33" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA34" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot11" value="0" />
+    <Control type="ScriptSlider" id="Div11" value="1" />
+    <Control type="ScriptSlider" id="tempo11" value="0" />
+    <Control type="ScriptButton" id="ModType11" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel11" value="1" />
+    <Control type="ScriptSlider" id="ExtTrig11" value="1" />
+    <Control type="ScriptSlider" id="Stage11" value="1" />
+    <Control type="ScriptSlider" id="MorphMod11" value="0.5" />
+    <Control type="ScriptSliderPack" id="TableVis11" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA44" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA45" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA46" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptSliderPack" id="SliderPackA47" value="-1.0" data="64....f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+....9C...3O...f+." />
+    <Control type="ScriptTable" id="ScriptTable12" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA35" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA36" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptTable" id="ScriptTableA37" value="0.0" data="24...............vO...f+....9C...vO" />
+    <Control type="ScriptButton" id="OneShot12" value="0" />
+    <Control type="ScriptSlider" id="Div12" value="1" />
+    <Control type="ScriptSlider" id="tempo12" value="0" />
+    <Control type="ScriptButton" id="ModType12" value="0" />
+    <Control type="ScriptComboBox" id="TrigSel12" value="1" />
+    <Control type="ScriptSlider" id="ExtTrig12" value="1" />
+    <Control type="ScriptSlider" id="Stage12" value="1" />
+    <Control type="ScriptSliderPack" id="TableVis12" value="-1.0" data="16....f+....9C...3O...f+." />
+    <Control type="ScriptComboBox" id="EnvVoiceSel5" value="1" />
+    <Control type="ScriptButton" id="TrigPeak1" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk1" value="0.5" />
+    <Control type="ScriptSlider" id="EnvDec1" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus1" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel1" value="0.5" />
+    <Control type="ScriptComboBox" id="EnvVoiceSel6" value="1" />
+    <Control type="ScriptButton" id="TrigPeak2" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk2" value="0.5" />
+    <Control type="ScriptSlider" id="EnvDec2" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus2" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel2" value="0.5" />
+    <Control type="ScriptComboBox" id="EnvVoiceSel7" value="1" />
+    <Control type="ScriptButton" id="TrigPeak3" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk3" value="0.5" />
+    <Control type="ScriptSlider" id="EnvDec3" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus3" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel3" value="0.5" />
+    <Control type="ScriptComboBox" id="EnvVoiceSel8" value="1" />
+    <Control type="ScriptButton" id="TrigPeak4" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk4" value="0.5" />
+    <Control type="ScriptSlider" id="EnvDec4" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus4" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel4" value="0.5" />
+    <Control type="ScriptSlider" id="EnvAtk5" value="0.5" />
+    <Control type="ScriptSlider" id="EnvDec5" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus5" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel5" value="0.5" />
+    <Control type="ScriptButton" id="EnvLoop1" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk6" value="0.5" />
+    <Control type="ScriptSlider" id="EnvDec6" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus6" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel6" value="0.5" />
+    <Control type="ScriptButton" id="EnvLoop2" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk7" value="0.5" />
+    <Control type="ScriptButton" id="ModType19" value="0" />
+    <Control type="ScriptSlider" id="EnvDec7" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus7" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel7" value="0.5" />
+    <Control type="ScriptButton" id="EnvLoop3" value="0" />
+    <Control type="ScriptSlider" id="EnvAtk8" value="0.5" />
+    <Control type="ScriptButton" id="ModType20" value="0" />
+    <Control type="ScriptSlider" id="EnvDec8" value="0.5" />
+    <Control type="ScriptSlider" id="EnvSus8" value="0.5" />
+    <Control type="ScriptSlider" id="EnvRel8" value="0.5" />
+    <Control type="ScriptButton" id="EnvLoop4" value="0" />
+    <Control type="ScriptSlider" id="RandMin1" value="0" />
+    <Control type="ScriptSlider" id="RandMax1" value="0" />
+    <Control type="ScriptButton" id="RandLock1" value="0" />
+    <Control type="ScriptButton" id="RandLock2" value="0" />
+    <Control type="ScriptSlider" id="RandMax2" value="0" />
+    <Control type="ScriptSlider" id="RandMin2" value="0" />
+    <Control type="ScriptButton" id="RandLock4" value="0" />
+    <Control type="ScriptSlider" id="RandMax4" value="0" />
+    <Control type="ScriptButton" id="RandLock3" value="0" />
+    <Control type="ScriptSlider" id="RandMax3" value="0" />
+    <Control type="ScriptSlider" id="RandMin3" value="0" />
+    <Control type="ScriptSlider" id="RandMin4" value="0" />
+    <Control type="ScriptSlider" id="RandMin5" value="0" />
+    <Control type="ScriptSlider" id="RandMax5" value="0" />
+    <Control type="ScriptButton" id="RandLock5" value="0" />
+    <Control type="ScriptButton" id="RandLock6" value="0" />
+    <Control type="ScriptSlider" id="RandMax6" value="0" />
+    <Control type="ScriptSlider" id="RandMin6" value="0" />
+    <Control type="ScriptButton" id="RandLock8" value="0" />
+    <Control type="ScriptSlider" id="RandMax8" value="0" />
+    <Control type="ScriptButton" id="RandLock7" value="0" />
+    <Control type="ScriptSlider" id="RandMax7" value="0" />
+    <Control type="ScriptSlider" id="RandMin7" value="0" />
+    <Control type="ScriptSlider" id="RandMin8" value="1" />
+    <Control type="ScriptSlider" id="RandMin9" value="0" />
+    <Control type="ScriptSlider" id="RandMax9" value="0" />
+    <Control type="ScriptButton" id="RandLock9" value="0" />
+    <Control type="ScriptButton" id="RandLock10" value="0" />
+    <Control type="ScriptSlider" id="RandMax10" value="0" />
+    <Control type="ScriptSlider" id="RandMin10" value="0" />
+    <Control type="ScriptButton" id="RandLock12" value="0" />
+    <Control type="ScriptSlider" id="RandMax12" value="0" />
+    <Control type="ScriptButton" id="RandLock11" value="0" />
+    <Control type="ScriptSlider" id="RandMax11" value="0" />
+    <Control type="ScriptSlider" id="RandMin11" value="0" />
+    <Control type="ScriptSlider" id="RandMin12" value="0" />
+    <Control type="ScriptSlider" id="RandMin13" value="0" />
+    <Control type="ScriptSlider" id="RandMax13" value="0" />
+    <Control type="ScriptButton" id="RandLock13" value="0" />
+    <Control type="ScriptButton" id="RandLock14" value="0" />
+    <Control type="ScriptSlider" id="RandMax14" value="0" />
+    <Control type="ScriptSlider" id="RandMin14" value="0" />
+    <Control type="ScriptSlider" id="RandMin15" value="0" />
+    <Control type="ScriptSlider" id="RandMax15" value="0" />
+    <Control type="ScriptButton" id="RandLock15" value="0" />
+    <Control type="ScriptSlider" id="RandMin16" value="0" />
+    <Control type="ScriptSlider" id="RandMax16" value="0" />
+    <Control type="ScriptButton" id="RandLock16" value="0" />
+    <Control type="ScriptSlider" id="RandMin17" value="0" />
+    <Control type="ScriptSlider" id="RandMax17" value="0" />
+    <Control type="ScriptButton" id="RandLock17" value="0" />
+    <Control type="ScriptButton" id="RandomiseSamples" value="0" />
+    <Control type="ScriptSlider" id="SampleMax1" value="0" />
+    <Control type="ScriptSlider" id="SampleMin1" value="0" />
+    <Control type="ScriptSlider" id="SampleMin2" value="0" />
+    <Control type="ScriptSlider" id="SampleMax2" value="0" />
+    <Control type="ScriptButton" id="RandomiseSamples1" value="0" />
+    <Control type="ScriptSlider" id="RandMin18" value="0" />
+    <Control type="ScriptSlider" id="RandMax18" value="0" />
+    <Control type="ScriptButton" id="RandLock18" value="0" />
+    <Control type="ScriptButton" id="RandLock19" value="0" />
+    <Control type="ScriptSlider" id="RandMax19" value="0" />
+    <Control type="ScriptSlider" id="RandMin19" value="0" />
+    <Control type="ScriptButton" id="RandLock20" value="0" />
+    <Control type="ScriptSlider" id="RandMax21" value="0" />
+    <Control type="ScriptButton" id="RandLock21" value="0" />
+    <Control type="ScriptSlider" id="RandMax20" value="0" />
+    <Control type="ScriptSlider" id="RandMin20" value="0" />
+    <Control type="ScriptSlider" id="RandMin21" value="0" />
+    <Control type="ScriptSlider" id="RandMin22" value="0" />
+    <Control type="ScriptSlider" id="RandMax22" value="0" />
+    <Control type="ScriptButton" id="RandLock22" value="0" />
+    <Control type="ScriptButton" id="RandLock23" value="0" />
+    <Control type="ScriptSlider" id="RandMax23" value="0" />
+    <Control type="ScriptSlider" id="RandMin23" value="0" />
+    <Control type="ScriptButton" id="RandLock24" value="0" />
+    <Control type="ScriptSlider" id="RandMax25" value="0" />
+    <Control type="ScriptButton" id="RandLock25" value="0" />
+    <Control type="ScriptSlider" id="RandMax24" value="0" />
+    <Control type="ScriptSlider" id="RandMin24" value="0" />
+    <Control type="ScriptSlider" id="RandMin25" value="1" />
+    <Control type="ScriptSlider" id="RandMin26" value="0" />
+    <Control type="ScriptSlider" id="RandMax26" value="0" />
+    <Control type="ScriptButton" id="RandLock26" value="0" />
+    <Control type="ScriptButton" id="RandLock27" value="0" />
+    <Control type="ScriptSlider" id="RandMax27" value="0" />
+    <Control type="ScriptSlider" id="RandMin27" value="0" />
+    <Control type="ScriptButton" id="RandLock28" value="0" />
+    <Control type="ScriptSlider" id="RandMax29" value="0" />
+    <Control type="ScriptButton" id="RandLock29" value="0" />
+    <Control type="ScriptSlider" id="RandMax28" value="0" />
+    <Control type="ScriptSlider" id="RandMin28" value="0" />
+    <Control type="ScriptSlider" id="RandMin29" value="0" />
+    <Control type="ScriptSlider" id="RandMin30" value="0" />
+    <Control type="ScriptSlider" id="RandMax30" value="0" />
+    <Control type="ScriptButton" id="RandLock30" value="0" />
+    <Control type="ScriptButton" id="RandLock31" value="0" />
+    <Control type="ScriptSlider" id="RandMax31" value="0" />
+    <Control type="ScriptSlider" id="RandMin31" value="0" />
+    <Control type="ScriptButton" id="RandLock32" value="0" />
+    <Control type="ScriptSlider" id="RandMax33" value="0" />
+    <Control type="ScriptButton" id="RandLock33" value="0" />
+    <Control type="ScriptSlider" id="RandMax32" value="0" />
+    <Control type="ScriptSlider" id="RandMin32" value="0" />
+    <Control type="ScriptSlider" id="RandMin33" value="0" />
+    <Control type="ScriptSlider" id="RandMin34" value="0" />
+    <Control type="ScriptSlider" id="RandMax34" value="0" />
+    <Control type="ScriptButton" id="RandLock34" value="0" />
+    <Control type="ScriptButton" id="RandomiseSamples2" value="0" />
+    <Control type="ScriptSlider" id="SampleMax3" value="0" />
+    <Control type="ScriptSlider" id="SampleMin3" value="0" />
+    <Control type="ScriptSlider" id="RandMin35" value="0" />
+    <Control type="ScriptSlider" id="RandMax35" value="0" />
+    <Control type="ScriptButton" id="RandLock35" value="0" />
+    <Control type="ScriptButton" id="RandLock36" value="0" />
+    <Control type="ScriptSlider" id="RandMax36" value="0" />
+    <Control type="ScriptSlider" id="RandMin36" value="0" />
+    <Control type="ScriptButton" id="RandLock37" value="0" />
+    <Control type="ScriptSlider" id="RandMax38" value="0" />
+    <Control type="ScriptButton" id="RandLock38" value="0" />
+    <Control type="ScriptSlider" id="RandMax37" value="0" />
+    <Control type="ScriptSlider" id="RandMin37" value="0" />
+    <Control type="ScriptSlider" id="RandMin38" value="0" />
+    <Control type="ScriptSlider" id="RandMin39" value="0" />
+    <Control type="ScriptSlider" id="RandMax39" value="0" />
+    <Control type="ScriptButton" id="RandLock39" value="0" />
+    <Control type="ScriptButton" id="RandLock40" value="0" />
+    <Control type="ScriptSlider" id="RandMax40" value="0" />
+    <Control type="ScriptSlider" id="RandMin40" value="0" />
+    <Control type="ScriptButton" id="RandLock41" value="0" />
+    <Control type="ScriptSlider" id="RandMax42" value="0" />
+    <Control type="ScriptButton" id="RandLock42" value="0" />
+    <Control type="ScriptSlider" id="RandMax41" value="0" />
+    <Control type="ScriptSlider" id="RandMin41" value="0" />
+    <Control type="ScriptSlider" id="RandMin42" value="1" />
+    <Control type="ScriptSlider" id="RandMin43" value="0" />
+    <Control type="ScriptSlider" id="RandMax43" value="0" />
+    <Control type="ScriptButton" id="RandLock43" value="0" />
+    <Control type="ScriptButton" id="RandLock44" value="0" />
+    <Control type="ScriptSlider" id="RandMax44" value="0" />
+    <Control type="ScriptSlider" id="RandMin44" value="0" />
+    <Control type="ScriptButton" id="RandLock45" value="0" />
+    <Control type="ScriptSlider" id="RandMax46" value="0" />
+    <Control type="ScriptButton" id="RandLock46" value="0" />
+    <Control type="ScriptSlider" id="RandMax45" value="0" />
+    <Control type="ScriptSlider" id="RandMin45" value="0" />
+    <Control type="ScriptSlider" id="RandMin46" value="0" />
+    <Control type="ScriptSlider" id="RandMin47" value="0" />
+    <Control type="ScriptSlider" id="RandMax47" value="0" />
+    <Control type="ScriptButton" id="RandLock47" value="0" />
+    <Control type="ScriptButton" id="RandLock48" value="0" />
+    <Control type="ScriptSlider" id="RandMax48" value="0" />
+    <Control type="ScriptSlider" id="RandMin48" value="0" />
+    <Control type="ScriptButton" id="RandLock49" value="0" />
+    <Control type="ScriptSlider" id="RandMax50" value="0" />
+    <Control type="ScriptButton" id="RandLock50" value="0" />
+    <Control type="ScriptSlider" id="RandMax49" value="0" />
+    <Control type="ScriptSlider" id="RandMin49" value="0" />
+    <Control type="ScriptSlider" id="RandMin50" value="0" />
+    <Control type="ScriptSlider" id="RandMin51" value="0" />
+    <Control type="ScriptSlider" id="RandMax51" value="0" />
+    <Control type="ScriptButton" id="RandLock51" value="0" />
+    <Control type="ScriptButton" id="RandomiseSamples3" value="0" />
+    <Control type="ScriptSlider" id="SampleMax4" value="0" />
+    <Control type="ScriptSlider" id="SampleMin4" value="0" />
+    <Control type="ScriptSlider" id="RandMin52" value="0" />
+    <Control type="ScriptSlider" id="RandMax52" value="0" />
+    <Control type="ScriptButton" id="RandLock52" value="0" />
+    <Control type="ScriptButton" id="RandLock53" value="0" />
+    <Control type="ScriptSlider" id="RandMax53" value="0" />
+    <Control type="ScriptSlider" id="RandMin53" value="0" />
+    <Control type="ScriptButton" id="RandLock54" value="0" />
+    <Control type="ScriptSlider" id="RandMax55" value="0" />
+    <Control type="ScriptButton" id="RandLock55" value="0" />
+    <Control type="ScriptSlider" id="RandMax54" value="0" />
+    <Control type="ScriptSlider" id="RandMin54" value="0" />
+    <Control type="ScriptSlider" id="RandMin55" value="0" />
+    <Control type="ScriptSlider" id="RandMin56" value="0" />
+    <Control type="ScriptSlider" id="RandMax56" value="0" />
+    <Control type="ScriptButton" id="RandLock56" value="0" />
+    <Control type="ScriptButton" id="RandLock57" value="0" />
+    <Control type="ScriptSlider" id="RandMax57" value="0" />
+    <Control type="ScriptSlider" id="RandMin57" value="0" />
+    <Control type="ScriptButton" id="RandLock58" value="0" />
+    <Control type="ScriptSlider" id="RandMax59" value="0" />
+    <Control type="ScriptButton" id="RandLock59" value="0" />
+    <Control type="ScriptSlider" id="RandMax58" value="0" />
+    <Control type="ScriptSlider" id="RandMin58" value="0" />
+    <Control type="ScriptSlider" id="RandMin59" value="1" />
+    <Control type="ScriptSlider" id="RandMin60" value="0" />
+    <Control type="ScriptSlider" id="RandMax60" value="0" />
+    <Control type="ScriptButton" id="RandLock60" value="0" />
+    <Control type="ScriptButton" id="RandLock61" value="0" />
+    <Control type="ScriptSlider" id="RandMax61" value="0" />
+    <Control type="ScriptSlider" id="RandMin61" value="0" />
+    <Control type="ScriptButton" id="RandLock62" value="0" />
+    <Control type="ScriptSlider" id="RandMax63" value="0" />
+    <Control type="ScriptButton" id="RandLock63" value="0" />
+    <Control type="ScriptSlider" id="RandMax62" value="0" />
+    <Control type="ScriptSlider" id="RandMin62" value="0" />
+    <Control type="ScriptSlider" id="RandMin63" value="0" />
+    <Control type="ScriptSlider" id="RandMin64" value="0" />
+    <Control type="ScriptSlider" id="RandMax64" value="0" />
+    <Control type="ScriptButton" id="RandLock64" value="0" />
+    <Control type="ScriptButton" id="RandLock65" value="0" />
+    <Control type="ScriptSlider" id="RandMax65" value="0" />
+    <Control type="ScriptSlider" id="RandMin65" value="0" />
+    <Control type="ScriptButton" id="RandLock66" value="0" />
+    <Control type="ScriptSlider" id="RandMax67" value="0" />
+    <Control type="ScriptButton" id="RandLock67" value="0" />
+    <Control type="ScriptSlider" id="RandMax66" value="0" />
+    <Control type="ScriptSlider" id="RandMin66" value="0" />
+    <Control type="ScriptSlider" id="RandMin67" value="0" />
+    <Control type="ScriptSlider" id="RandMin68" value="0" />
+    <Control type="ScriptSlider" id="RandMax68" value="0" />
+    <Control type="ScriptButton" id="RandLock68" value="0" />
+    <Control type="ScriptComboBox" id="MidiNote" value="37" />
+    <Control type="ScriptSlider" id="FinVol1" value="-6.099998474" />
+    <Control type="ScriptSlider" id="FinVol2" value="-13.99999905" />
+    <Control type="ScriptSlider" id="FinVol3" value="-6.399998665" />
+    <Control type="ScriptSlider" id="FinVol4" value="-100" />
+    <Control type="ScriptSlider" id="MasterVol" value="-6" />
+    <Control type="ScriptComboBox" id="Playback" value="1" />
+    <Control type="ScriptSlider" id="MasterXf" value="0" />
+    <Control type="ScriptSlider" id="Smooth" value="0" />
+    <Control type="ScriptButton" id="ClosePreset" value="0" />
+    <Control type="ScriptComboBox" id="VoiceNumber" value="3" />
+    <Control type="ScriptComboBox" id="Poly" value="1" />
+  </Content>
+  <MidiAutomation />
+  <MPEData Enabled="0" />
+  <MatrixData>
+    <Connection TargetId="LFO3_Stage" SourceIndex="11" Mode="1" Intensity="-1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_1_FX_Mix" SourceIndex="8" Mode="1" Intensity="0.02988281287252903" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_1_PositionA" SourceIndex="13" Mode="1" Intensity="0.5" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_1_PositionB" SourceIndex="14" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_1_PositionC" SourceIndex="12" Mode="1" Intensity="0.3300000131130219" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_1_PositionD" SourceIndex="15" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_1_WindowShape" SourceIndex="8" Mode="1" Intensity="0.01999999955296516" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_2_GrainMix" SourceIndex="11" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_2_Pitch" SourceIndex="20" Mode="1" Intensity="0.009999999776482582" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_2_PositionA" SourceIndex="14" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_2_PositionB" SourceIndex="10" Mode="1" Intensity="-0.5400000214576721" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_2_PositionC" SourceIndex="13" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_2_PositionD" SourceIndex="8" Mode="1" Intensity="0.1400000005960464" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_3_GrainDensity" SourceIndex="8" Mode="1" Intensity="0.1488281190395355" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_3_GrainMix" SourceIndex="17" Mode="1" Intensity="-0.5400000214576721" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_3_PositionA" SourceIndex="15" Mode="1" Intensity="0.3300000131130219" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_3_PositionB" SourceIndex="10" Mode="1" Intensity="-0.5400000214576721" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_3_PositionC" SourceIndex="13" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_3_PositionD" SourceIndex="8" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_GrainMs" SourceIndex="9" Mode="1" Intensity="-0.009999999776482582" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_Pitch" SourceIndex="20" Mode="1" Intensity="0.009999999776482582" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_PitchSpread" SourceIndex="10" Mode="1" Intensity="-0.01999999955296516" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_PositionA" SourceIndex="12" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_PositionB" SourceIndex="10" Mode="1" Intensity="-0.5400000214576721" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_PositionC" SourceIndex="13" Mode="1" Intensity="1" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+    <Connection TargetId="Voice_4_PositionD" SourceIndex="8" Mode="1" Intensity="0.1400000005960464" AuxIndex="-1" AuxIntensity="0" Inverted="0" />
+  </MatrixData>
+</Preset>

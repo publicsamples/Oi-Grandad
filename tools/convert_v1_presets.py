@@ -196,7 +196,7 @@ class Converter:
                 value = clamp(value, lo, hi)
             control = ET.SubElement(content, "Control", type=kind, id=id, value=str(value))
             if kind == "ScriptSliderPack":
-                control.set("data", encode_floats([1, 0, 0, 0]) if id.startswith("TableVis") else ZERO_PACK)
+                control.set("data", encode_floats([1, 1, 1, 1]) if id.startswith("TableVis") else ZERO_PACK)
                 control.set("value", "-1")
             elif kind == "ScriptTable":
                 control.set("data", LINEAR_TABLE)
@@ -241,7 +241,7 @@ class Converter:
                 continue
             if abs(amount) > 1:
                 self.warn(f"Combined route {self.sources[index]} -> {target} clipped to ±1.")
-            ET.SubElement(matrix, "Connection", TargetId=target, Mode="1", SourceIndex=str(index),
+            ET.SubElement(matrix, "Connection", TargetId=target, Mode="2" if target.endswith("_Pan") else "1", SourceIndex=str(index),
                           Intensity=str(clamp(amount, -1, 1)), AuxIndex="-1", AuxIntensity="0", Inverted="0")
         self.validate()
         ignored = {}

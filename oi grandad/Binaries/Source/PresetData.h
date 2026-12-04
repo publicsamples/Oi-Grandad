@@ -18,7 +18,7 @@ namespace PresetData
     const int           midiFilesSize = 28;
 
     extern const char*  preset;
-    const int           presetSize = 32874;
+    const int           presetSize = 32857;
 
     extern const char*  samplemaps;
     const int           samplemapsSize = 28;

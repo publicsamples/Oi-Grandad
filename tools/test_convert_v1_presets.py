@@ -47,8 +47,8 @@ class ConversionTests(unittest.TestCase):
                     self.assertTrue(self.converter.sources[index].startswith(("LFO", "Track")))
                     self.assertLessEqual(abs(float(c.get("Intensity"))), 1)
                     self.assertGreater(abs(float(c.get("Intensity"))), 1e-6)
-                    # A signed amount and a bipolar source signal are different.
-                    self.assertEqual(c.get("Mode"), "1")
+                    # Centre left/right pan; other routes keep unipolar sources.
+                    self.assertEqual(c.get("Mode"), "2" if c.get("TargetId").endswith("_Pan") else "1")
 
     def test_sample_paths_resolve_to_identical_files(self):
         if not (migration.NEW / "AudioFiles").is_dir():
@@ -109,7 +109,7 @@ class ConversionTests(unittest.TestCase):
                 elif c.get("type") in {"ScriptTable", "ScriptSliderPack"}:
                     values = migration.decode_floats(c.get("data"))
                     if c.get("id").startswith("TableVis"):
-                        self.assertEqual(values, [1, 0, 0, 0])
+                        self.assertEqual(values, [1, 1, 1, 1])
 
 
 if __name__ == "__main__":

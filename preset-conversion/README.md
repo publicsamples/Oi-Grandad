@@ -143,13 +143,16 @@ tempo sync cannot be represented by this v2 delay module and is reported.
 
 The twelve old sources map to LFO1–12. Patterns and table point data are decoded,
 validated, and copied to all four corresponding v2 stages, with stage 1 selected.
+Stage display packs (`TableVis1–12`) retain `[1, 1, 1, 1]`, keeping all four
+numbered background boxes visible. Their contents do not select the active stage.
 Legacy reverse direction is baked into reversed step/curve data. Free/note
 trigger modes are retained. Source-driven resets are approximated through
 v2 external trigger inputs; their threshold/reset timing can differ.
 
 Most legacy depths become `2 × depth − 1`; pan depth is already bipolar and is
-retained. Connections use signed intensities with **unipolar source signals**:
-a negative amount does not imply that the source itself should be centred.
+retained. Left/right pan routes use **bipolar** mode; pan-spread and the other
+routes use signed intensities with unipolar source signals. A negative amount
+alone does not imply that the source itself should be centred.
 Both old position inputs route to the same primary scrub position. Duplicate
 source/destination connections are summed. Out-of-range sums are capped and
 reported. Grain-time modulation amounts account for the changed destination

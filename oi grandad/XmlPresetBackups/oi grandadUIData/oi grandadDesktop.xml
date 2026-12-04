@@ -8,7 +8,7 @@
              textColour="15919073" processorId="Granular2" bgColour="16777215">
     <Component type="ScriptPanel" id="V0" x="7" y="45" width="930" height="640"
                parentComponent="Og" itemColour="1307435489" itemColour2="1139663329"
-               bgColour="16777215" textColour="16777215" visible="0">
+               bgColour="16777215" textColour="16777215">
       <Component type="ScriptPanel" id="Grain" x="10" y="10" width="670" height="330"
                  text="wave1" bgColour="4294038451" itemColour="3001935573" itemColour2="3001935573"
                  borderSize="1.0" textColour="4278190080" parentComponent="V0"
@@ -565,7 +565,7 @@
     </Component>
     <Component type="ScriptPanel" id="V1" x="7" y="45" width="930" height="640"
                parentComponent="Og" itemColour="1307435489" itemColour2="1139663329"
-               bgColour="16777215" textColour="16777215">
+               bgColour="16777215" textColour="16777215" visible="0">
       <Component type="ScriptPanel" id="Random2" x="513" y="533" width="170" height="100"
                  itemColour="4293781205" itemColour2="4293781205" parentComponent="V1"
                  textColour="4278190080">
@@ -1495,10 +1495,10 @@
         <Component type="ScriptPanel" id="VoiceGrain3" x="9" y="226" width="390"
                    height="95" parentComponent="Grain3" borderRadius="0.0" itemColour="4293781205"
                    itemColour2="4293781205" textColour="268435456">
-          <Component type="ScriptLabel" id="DenseLabel3007" x="293" y="36" textColour="4280884766"
+          <Component type="ScriptLabel" id="DenseLabel3007" x="293" y="34" textColour="4280884766"
                      width="50" height="10" fontName="Montserrat" editable="0" parentComponent="VoiceGrain3"
                      fontStyle="Regular" fontSize="15.0" text="BLOOM" alignment="left"/>
-          <Component type="ScriptLabel" id="DenseLabel3008" x="341" y="36" textColour="4280884766"
+          <Component type="ScriptLabel" id="DenseLabel3008" x="341" y="34" textColour="4280884766"
                      width="50" height="10" fontName="Montserrat" editable="0" parentComponent="VoiceGrain3"
                      fontStyle="Regular" fontSize="15.0" text="DIFF" alignment="left"/>
           <Component type="ScriptComboBox" id="SpreadDirMode3" x="171" y="2" max="4"
@@ -2242,7 +2242,7 @@
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                      scaleFactor="0.0" width="60" height="60" processorId="END" parameterId="Ratio"
                      bgColour="4292665834" showValuePopup="Below" pluginParameterName="Post FX: Mix"
-                     matrixTargetId="Master_Ratio" stepSize="1.0" max="10.0" middlePosition="4.0"
+                     matrixTargetId="Master_Ratio" stepSize="0.0" max="10.0" middlePosition="4.0"
                      min="1.0" defaultValue="2.099999904632568"/>
           <Component type="ScriptSlider" id="MakeUp" x="102" y="7" parentComponent="VoiceParam44"
                      filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
@@ -2442,18 +2442,18 @@
         <Component type="ScriptSlider" id="MacroPos2" x="9" y="123" parentComponent="EzVoice2"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
-                   bgColour="4286491829" saveInPreset="0" isMetaParameter="1" matrixTargetId="Voice_1_PositionA"/>
+                   bgColour="4286491829" saveInPreset="0" isMetaParameter="1" matrixTargetId="Voice_2_PositionA"/>
         <Component type="ScriptSlider" id="MacroPitch2" x="58" y="123" parentComponent="EzVoice2"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
                    bgColour="4286491829" saveInPreset="0" isMetaParameter="1" min="-12.0"
                    max="12.0" stepSize="0.1000000014901161" middlePosition="0.0"
-                   matrixTargetId="Voice_1_Pitch"/>
+                   matrixTargetId="Voice_2_Pitch"/>
         <Component type="ScriptSlider" id="MacroGain1" x="108" y="123" parentComponent="EzVoice2"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
                    bgColour="4286491829" saveInPreset="0" isMetaParameter="1" defaultValue="1.0"
-                   matrixTargetId="Voice_1_Volume"/>
+                   matrixTargetId="Voice_2_Volume"/>
         <Component type="ScriptLabel" id="ParamLabel215" x="59" y="165" textColour="4280884766"
                    width="40" height="20" fontName="Montserrat" editable="0" parentComponent="EzVoice2"
                    fontStyle="Regular" fontSize="12.0" text="PITCH" alignment="left"/>
@@ -2490,18 +2490,18 @@
         <Component type="ScriptSlider" id="MacroPos3" x="9" y="123" parentComponent="EzVoice3"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
-                   bgColour="4286491829" saveInPreset="0" isMetaParameter="1" matrixTargetId="Voice_1_PositionA"/>
+                   bgColour="4286491829" saveInPreset="0" isMetaParameter="1" matrixTargetId="Voice_3_PositionA"/>
         <Component type="ScriptSlider" id="MacroPitch3" x="58" y="123" parentComponent="EzVoice3"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
                    bgColour="4286491829" saveInPreset="0" isMetaParameter="1" min="-12.0"
                    max="12.0" stepSize="0.1000000014901161" middlePosition="0.0"
-                   matrixTargetId="Voice_1_Pitch"/>
+                   matrixTargetId="Voice_3_Pitch"/>
         <Component type="ScriptSlider" id="MacroGain2" x="108" y="123" parentComponent="EzVoice3"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
                    bgColour="4286491829" saveInPreset="0" isMetaParameter="1" defaultValue="1.0"
-                   matrixTargetId="Voice_1_Volume"/>
+                   matrixTargetId="Voice_3_Volume"/>
         <Component type="ScriptLabel" id="ParamLabel223" x="60" y="165" textColour="4280884766"
                    width="40" height="20" fontName="Montserrat" editable="0" parentComponent="EzVoice3"
                    fontStyle="Regular" fontSize="12.0" text="PITCH" alignment="left"/>
@@ -2538,18 +2538,18 @@
         <Component type="ScriptSlider" id="MacroPos4" x="9" y="123" parentComponent="EzVoice4"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
-                   bgColour="4286491829" saveInPreset="0" isMetaParameter="1" matrixTargetId="Voice_1_PositionA"/>
+                   bgColour="4286491829" saveInPreset="0" isMetaParameter="1" matrixTargetId="Voice_4_PositionA"/>
         <Component type="ScriptSlider" id="MacroPitch4" x="58" y="123" parentComponent="EzVoice4"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
                    bgColour="4286491829" saveInPreset="0" isMetaParameter="1" min="-12.0"
                    max="12.0" stepSize="0.1000000014901161" middlePosition="0.0"
-                   matrixTargetId="Voice_1_Pitch"/>
+                   matrixTargetId="Voice_4_Pitch"/>
         <Component type="ScriptSlider" id="MacroGain3" x="108" y="123" parentComponent="EzVoice4"
                    filmstripImage="{PROJECT_FOLDER}bigyellowwithfire6.png" numStrips="206.0"
                    scaleFactor="0.1599999964237213" width="40" height="40" showValuePopup="Below"
                    bgColour="4286491829" saveInPreset="0" isMetaParameter="1" defaultValue="1.0"
-                   matrixTargetId="Voice_1_Volume"/>
+                   matrixTargetId="Voice_4_Volume"/>
         <Component type="ScriptLabel" id="ParamLabel228" x="60" y="165" textColour="4280884766"
                    width="40" height="20" fontName="Montserrat" editable="0" parentComponent="EzVoice4"
                    fontStyle="Regular" fontSize="12.0" text="PITCH" alignment="left"/>

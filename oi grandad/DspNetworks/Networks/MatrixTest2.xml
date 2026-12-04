@@ -1717,14 +1717,6 @@
           <Connection NodeId="jpanner" ParameterId="Pan"/>
         </Connections>
       </Parameter>
-      <Parameter MinValue="-100.0" MaxValue="0.0" StepSize="0.1000000014901161"
-                 SkewFactor="5.422270774841309" ID="Vol" Value="-2.399998545646682"
-                 TextToValueConverter="Decibel" ExternalModulation="Disabled"
-                 ModColour="0" DefaultValue="0.0">
-        <Connections>
-          <Connection NodeId="gain3" ParameterId="Gain"/>
-        </Connections>
-      </Parameter>
       <Parameter MinValue="0.0" MaxValue="1.0" StepSize="1.0" ID="GrainSync" Value="1.0"
                  DefaultValue="0.0">
         <Connections>
@@ -1805,6 +1797,11 @@
                  ExternalModulation="Disabled" ModColour="0">
         <Connections>
           <Connection NodeId="branch2" ParameterId="Index"/>
+        </Connections>
+      </Parameter>
+      <Parameter MinValue="0.0" MaxValue="1.0" ID="Vol" Value="0.0">
+        <Connections>
+          <Connection NodeId="gain3" ParameterId="Gain"/>
         </Connections>
       </Parameter>
     </Parameters>

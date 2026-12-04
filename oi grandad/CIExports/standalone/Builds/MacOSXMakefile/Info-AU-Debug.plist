@@ -18,9 +18,9 @@
     <key>CFBundleSignature</key>
     <string>????</string>
     <key>CFBundleShortVersionString</key>
-    <string>2.5.0</string>
+    <string>2.5.3</string>
     <key>CFBundleVersion</key>
-    <string>2.5.0</string>
+    <string>2.5.3</string>
     <key>NSHumanReadableCopyright</key>
     <string>2024 MS</string>
     <key>NSHighResolutionCapable</key>
@@ -41,7 +41,7 @@
         <key>subtype</key>
         <string>Msog</string>
         <key>version</key>
-        <integer>132352</integer>
+        <integer>132355</integer>
         <key>resourceUsage</key>
         <dict>
           <key>network.client</key>

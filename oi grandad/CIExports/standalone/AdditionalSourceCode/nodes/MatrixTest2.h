@@ -1108,6 +1108,11 @@ DECLARE_PARAMETER_RANGE_STEP(GrainTravelShape_InputRange,
 using GrainTravelShape = parameter::chain<GrainTravelShape_InputRange, 
                                           parameter::plain<MatrixTest2_impl::pack8_writer_t, 7>>;
 
+template <int NV>
+using Vol = parameter::from0To1<core::gain<NV>, 
+                                0, 
+                                MatrixTest2_impl::xfader_c0Range>;
+
 using Scrub = parameter::empty;
 using GrainSize = Scrub;
 template <int NV>
@@ -1144,8 +1149,6 @@ using FxMeta1 = Scrub;
 using ModOut2 = Scrub;
 template <int NV>
 using Pan = parameter::plain<jdsp::jpanner<NV>, 0>;
-template <int NV>
-using Vol = parameter::plain<core::gain<NV>, 0>;
 template <int NV>
 using GrainSync = parameter::plain<MatrixTest2_impl::tempo_sync_t<NV>, 
                                    2>;
@@ -1204,7 +1207,6 @@ using MatrixTest2_t_plist = parameter::list<Scrub,
                                             Resonance<NV>, 
                                             ModOut2, 
                                             Pan<NV>, 
-                                            Vol<NV>, 
                                             GrainSync<NV>, 
                                             GrainDiv<NV>, 
                                             GrainTempo<NV>, 
@@ -1218,7 +1220,8 @@ using MatrixTest2_t_plist = parameter::list<Scrub,
                                             GrainTravelShape, 
                                             BloomOn<NV>, 
                                             BloomDiv<NV>, 
-                                            IndOut<NV>>;
+                                            IndOut<NV>, 
+                                            Vol<NV>>;
 }
 
 template <int NV>
@@ -1294,42 +1297,42 @@ template <int NV> struct instance: public MatrixTest2_impl::MatrixTest2_t_<NV>
             0x754F, 0x3274, 0x0000, 0x0000, 0x0000, 0x0000, 0x4040, 0x0000, 
             0x0000, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x005C, 0x0016, 0x0000, 
             0x6150, 0x006E, 0x0000, 0x8000, 0x00BF, 0x8000, 0x663F, 0xCE66, 
-            0x003C, 0x8000, 0x003F, 0x0000, 0x5C00, 0x1706, 0x0000, 0x5600, 
-            0x6C6F, 0x0000, 0x0000, 0xC2C8, 0x0000, 0x0000, 0x9994, 0xC019, 
-            0x833E, 0x40AD, 0xCCCD, 0x3DCC, 0x005C, 0x0018, 0x0000, 0x7247, 
-            0x6961, 0x536E, 0x6E79, 0x0063, 0x0000, 0x0000, 0x0000, 0x8000, 
-            0x003F, 0x8000, 0x003F, 0x8000, 0x003F, 0x8000, 0x5C3F, 0x1900, 
-            0x0000, 0x4700, 0x6172, 0x6E69, 0x6944, 0x0076, 0x0000, 0x8000, 
-            0x003F, 0x0000, 0x0042, 0xE800, 0x0041, 0x8000, 0x003F, 0x8000, 
-            0x5C3F, 0x1A00, 0x0000, 0x4700, 0x6172, 0x6E69, 0x6554, 0x706D, 
-            0x006F, 0x0000, 0x0000, 0x0000, 0x9000, 0x0041, 0xA000, 0x0040, 
-            0x8000, 0x003F, 0x8000, 0x5C3F, 0x1B00, 0x0000, 0x5000, 0x7469, 
-            0x6863, 0x6944, 0x6976, 0x6564, 0x0000, 0x0000, 0x3F80, 0x0000, 
-            0x4200, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x005C, 
-            0x001C, 0x0000, 0x6950, 0x6374, 0x5468, 0x6D65, 0x6F70, 0x0000, 
-            0x0000, 0x0000, 0x0000, 0x4190, 0x0000, 0x4040, 0x0000, 0x3F80, 
-            0x0000, 0x3F80, 0x005C, 0x001D, 0x0000, 0x6552, 0x7073, 0x7761, 
-            0x006E, 0x0000, 0x0000, 0x0000, 0x8000, 0x003F, 0x0000, 0x0000, 
-            0x8000, 0x003F, 0x0000, 0x5C00, 0x1E00, 0x0000, 0x4400, 0x6669, 
-            0x7566, 0x6973, 0x6E6F, 0x0000, 0x0000, 0x0000, 0x0000, 0x3F80, 
-            0x990B, 0x3E96, 0x0000, 0x3F80, 0x0000, 0x0000, 0x005C, 0x001F, 
-            0x0000, 0x6950, 0x6374, 0x5368, 0x6E79, 0x0063, 0x0000, 0x0000, 
-            0x0000, 0x8000, 0x003F, 0x8000, 0x003F, 0x8000, 0x003F, 0x0000, 
-            0x5C00, 0x2000, 0x0000, 0x4700, 0x696C, 0x6564, 0x0000, 0x0000, 
-            0x0000, 0x0000, 0x3F80, 0xB333, 0x3E4B, 0x0000, 0x3F80, 0x0000, 
-            0x0000, 0x005C, 0x0021, 0x0000, 0x6850, 0x7361, 0x5365, 0x6163, 
-            0x7474, 0x7265, 0x6853, 0x7061, 0x0065, 0x0000, 0x8000, 0x003F, 
-            0xA000, 0x0040, 0x8000, 0x003F, 0x8000, 0x003F, 0x8000, 0x5C3F, 
-            0x2200, 0x0000, 0x4700, 0x6172, 0x6E69, 0x7254, 0x7661, 0x6C65, 
-            0x6853, 0x7061, 0x0065, 0x0000, 0x8000, 0x003F, 0x8000, 0x0040, 
-            0x4000, 0x0040, 0x8000, 0x003F, 0x8000, 0x5C3F, 0x2300, 0x0000, 
-            0x4200, 0x6F6C, 0x6D6F, 0x6E4F, 0x0000, 0x0000, 0x0000, 0x0000, 
-            0x3F80, 0xAC85, 0x3F7E, 0x0000, 0x3F80, 0x0000, 0x0000, 0x005C, 
-            0x0024, 0x0000, 0x6C42, 0x6F6F, 0x446D, 0x7669, 0x0000, 0x0000, 
-            0x3F80, 0x0000, 0x4200, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x0000, 
-            0x3F80, 0x005C, 0x0025, 0x0000, 0x6E49, 0x4F64, 0x7475, 0x0000, 
-            0x0000, 0x0000, 0x0000, 0x4040, 0x0000, 0x0000, 0x0000, 0x3F80, 
-            0x0000, 0x3F80, 0x0000, 0x0000
+            0x003C, 0x8000, 0x003F, 0x0000, 0x5C00, 0x1700, 0x0000, 0x4700, 
+            0x6172, 0x6E69, 0x7953, 0x636E, 0x0000, 0x0000, 0x0000, 0x0000, 
+            0x3F80, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x005C, 
+            0x0018, 0x0000, 0x7247, 0x6961, 0x446E, 0x7669, 0x0000, 0x0000, 
+            0x3F80, 0x0000, 0x4200, 0x0000, 0x41E8, 0x0000, 0x3F80, 0x0000, 
+            0x3F80, 0x005C, 0x0019, 0x0000, 0x7247, 0x6961, 0x546E, 0x6D65, 
+            0x6F70, 0x0000, 0x0000, 0x0000, 0x0000, 0x4190, 0x0000, 0x40A0, 
+            0x0000, 0x3F80, 0x0000, 0x3F80, 0x005C, 0x001A, 0x0000, 0x6950, 
+            0x6374, 0x4468, 0x7669, 0x6469, 0x0065, 0x0000, 0x8000, 0x003F, 
+            0x0000, 0x0042, 0x8000, 0x003F, 0x8000, 0x003F, 0x8000, 0x5C3F, 
+            0x1B00, 0x0000, 0x5000, 0x7469, 0x6863, 0x6554, 0x706D, 0x006F, 
+            0x0000, 0x0000, 0x0000, 0x9000, 0x0041, 0x4000, 0x0040, 0x8000, 
+            0x003F, 0x8000, 0x5C3F, 0x1C00, 0x0000, 0x5200, 0x7365, 0x6170, 
+            0x6E77, 0x0000, 0x0000, 0x0000, 0x0000, 0x3F80, 0x0000, 0x0000, 
+            0x0000, 0x3F80, 0x0000, 0x0000, 0x005C, 0x001D, 0x0000, 0x6944, 
+            0x6666, 0x7375, 0x6F69, 0x006E, 0x0000, 0x0000, 0x0000, 0x8000, 
+            0x0B3F, 0x9699, 0x003E, 0x8000, 0x003F, 0x0000, 0x5C00, 0x1E00, 
+            0x0000, 0x5000, 0x7469, 0x6863, 0x7953, 0x636E, 0x0000, 0x0000, 
+            0x0000, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x0000, 
+            0x0000, 0x005C, 0x001F, 0x0000, 0x6C47, 0x6469, 0x0065, 0x0000, 
+            0x0000, 0x0000, 0x8000, 0x333F, 0x4BB3, 0x003E, 0x8000, 0x003F, 
+            0x0000, 0x5C00, 0x2000, 0x0000, 0x5000, 0x6168, 0x6573, 0x6353, 
+            0x7461, 0x6574, 0x5372, 0x6168, 0x6570, 0x0000, 0x0000, 0x3F80, 
+            0x0000, 0x40A0, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x0000, 0x3F80, 
+            0x005C, 0x0021, 0x0000, 0x7247, 0x6961, 0x546E, 0x6172, 0x6576, 
+            0x536C, 0x6168, 0x6570, 0x0000, 0x0000, 0x3F80, 0x0000, 0x4080, 
+            0x0000, 0x4040, 0x0000, 0x3F80, 0x0000, 0x3F80, 0x005C, 0x0022, 
+            0x0000, 0x6C42, 0x6F6F, 0x4F6D, 0x006E, 0x0000, 0x0000, 0x0000, 
+            0x8000, 0x853F, 0x7EAC, 0x003F, 0x8000, 0x003F, 0x0000, 0x5C00, 
+            0x2300, 0x0000, 0x4200, 0x6F6C, 0x6D6F, 0x6944, 0x0076, 0x0000, 
+            0x8000, 0x003F, 0x0000, 0x0042, 0x8000, 0x003F, 0x8000, 0x003F, 
+            0x8000, 0x5C3F, 0x2400, 0x0000, 0x4900, 0x646E, 0x754F, 0x0074, 
+            0x0000, 0x0000, 0x0000, 0x4000, 0x0040, 0x0000, 0x0000, 0x8000, 
+            0x003F, 0x8000, 0x5C3F, 0x2500, 0x0000, 0x5600, 0x6C6F, 0x0000, 
+            0x0000, 0x0000, 0x0000, 0x3F80, 0x0000, 0x0000, 0x0000, 0x3F80, 
+            0x0000, 0x0000, 0x0000, 0x0000
 		};
 		SNEX_METADATA_ENCODED_MOD_INFO(20)
 		{
@@ -1581,35 +1584,35 @@ template <int NV> struct instance: public MatrixTest2_impl::MatrixTest2_t_<NV>
 		
 		this->getParameterT(22).connectT(0, jpanner); // Pan -> jpanner::Pan
 		
-		this->getParameterT(23).connectT(0, gain3); // Vol -> gain3::Gain
+		this->getParameterT(23).connectT(0, tempo_sync); // GrainSync -> tempo_sync::Enabled
 		
-		this->getParameterT(24).connectT(0, tempo_sync); // GrainSync -> tempo_sync::Enabled
+		this->getParameterT(24).connectT(0, tempo_sync); // GrainDiv -> tempo_sync::Multiplier
 		
-		this->getParameterT(25).connectT(0, tempo_sync); // GrainDiv -> tempo_sync::Multiplier
+		this->getParameterT(25).connectT(0, tempo_sync); // GrainTempo -> tempo_sync::Tempo
 		
-		this->getParameterT(26).connectT(0, tempo_sync); // GrainTempo -> tempo_sync::Tempo
+		this->getParameterT(26).connectT(0, tempo_sync1); // PitchDivide -> tempo_sync1::Multiplier
 		
-		this->getParameterT(27).connectT(0, tempo_sync1); // PitchDivide -> tempo_sync1::Multiplier
+		this->getParameterT(27).connectT(0, tempo_sync1); // PitchTempo -> tempo_sync1::Tempo
 		
-		this->getParameterT(28).connectT(0, tempo_sync1); // PitchTempo -> tempo_sync1::Tempo
+		this->getParameterT(28).connectT(0, granular_player_stepquant_density_hybrid_native); // Respawn -> granular_player_stepquant_density_hybrid_native::Respawn
 		
-		this->getParameterT(29).connectT(0, granular_player_stepquant_density_hybrid_native); // Respawn -> granular_player_stepquant_density_hybrid_native::Respawn
+		this->getParameterT(29).connectT(0, granular_player_stepquant_density_hybrid_native); // Diffusion -> granular_player_stepquant_density_hybrid_native::Diffusion
 		
-		this->getParameterT(30).connectT(0, granular_player_stepquant_density_hybrid_native); // Diffusion -> granular_player_stepquant_density_hybrid_native::Diffusion
+		this->getParameterT(30).connectT(0, pack8_writer); // PitchSync -> pack8_writer::Value5
 		
-		this->getParameterT(31).connectT(0, pack8_writer); // PitchSync -> pack8_writer::Value5
+		this->getParameterT(31).connectT(0, pack8_writer); // Glide -> pack8_writer::Value6
 		
-		this->getParameterT(32).connectT(0, pack8_writer); // Glide -> pack8_writer::Value6
+		this->getParameterT(32).connectT(0, pack8_writer); // PhaseScatterShape -> pack8_writer::Value7
 		
-		this->getParameterT(33).connectT(0, pack8_writer); // PhaseScatterShape -> pack8_writer::Value7
+		this->getParameterT(33).connectT(0, pack8_writer); // GrainTravelShape -> pack8_writer::Value8
 		
-		this->getParameterT(34).connectT(0, pack8_writer); // GrainTravelShape -> pack8_writer::Value8
+		this->getParameterT(34).connectT(0, granular_player_stepquant_density_hybrid_native); // BloomOn -> granular_player_stepquant_density_hybrid_native::CloudAmount
 		
-		this->getParameterT(35).connectT(0, granular_player_stepquant_density_hybrid_native); // BloomOn -> granular_player_stepquant_density_hybrid_native::CloudAmount
+		this->getParameterT(35).connectT(0, tempo_sync3); // BloomDiv -> tempo_sync3::Multiplier
 		
-		this->getParameterT(36).connectT(0, tempo_sync3); // BloomDiv -> tempo_sync3::Multiplier
+		this->getParameterT(36).connectT(0, branch2); // IndOut -> branch2::Index
 		
-		this->getParameterT(37).connectT(0, branch2); // IndOut -> branch2::Index
+		this->getParameterT(37).connectT(0, gain3); // Vol -> gain3::Gain
 		
 		// Modulation Connections ------------------------------------------------------------------
 		
@@ -2004,20 +2007,20 @@ template <int NV> struct instance: public MatrixTest2_impl::MatrixTest2_t_<NV>
 		this->setParameterT(20, 1.);
 		this->setParameterT(21, 0.);
 		this->setParameterT(22, 0.0251953);
-		this->setParameterT(23, -2.4);
-		this->setParameterT(24, 1.);
-		this->setParameterT(25, 29.);
-		this->setParameterT(26, 5.);
-		this->setParameterT(27, 1.);
-		this->setParameterT(28, 3.);
-		this->setParameterT(29, 0.);
-		this->setParameterT(30, 0.294136);
-		this->setParameterT(31, 1.);
-		this->setParameterT(32, 0.198926);
-		this->setParameterT(33, 1.);
-		this->setParameterT(34, 3.);
-		this->setParameterT(35, 0.99482);
-		this->setParameterT(36, 1.);
+		this->setParameterT(23, 1.);
+		this->setParameterT(24, 29.);
+		this->setParameterT(25, 5.);
+		this->setParameterT(26, 1.);
+		this->setParameterT(27, 3.);
+		this->setParameterT(28, 0.);
+		this->setParameterT(29, 0.294136);
+		this->setParameterT(30, 1.);
+		this->setParameterT(31, 0.198926);
+		this->setParameterT(32, 1.);
+		this->setParameterT(33, 3.);
+		this->setParameterT(34, 0.99482);
+		this->setParameterT(35, 1.);
+		this->setParameterT(36, 0.);
 		this->setParameterT(37, 0.);
 		this->setExternalData({}, -1);
 	}
