@@ -276,6 +276,10 @@ if [[ -z "$SNAPSHOT_CURRENT_MODE" ]]; then
   fi
   HISE_SOURCE_DIR="$(cd "$HISE_SOURCE_DIR" && pwd)"
 
+  # Patch the actual module checkout compiled by the exported projects. This
+  # does not modify/rebuild the already-installed HISE editor executable.
+  python3 "$REPO_ROOT/tools/apply_hise_audio_safety.py" --hise-source "$HISE_SOURCE_DIR"
+
   if [[ -z "$PROJUCER_BIN" ]]; then
     detect_projucer_bin || true
   fi

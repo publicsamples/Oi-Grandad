@@ -32,6 +32,9 @@ jobs:
             throw "Checked out HISE revision does not match repo pin."
           }
 
+      - name: Apply HISE audio safety patches
+        run: python tools/apply_hise_audio_safety.py
+
       - name: Resolve export roots
         shell: pwsh
         run: |

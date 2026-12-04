@@ -12,6 +12,12 @@ from the live export. Updating only `Binaries/Source` leaves CI using old code.
 
 ## Before committing
 
+**Audio safety source changes:** CI now applies the repository-owned HISE audio
+safety patch before compiling. The preparation helper applies it to the selected
+`--hise-source` checkout too. Existing binaries remain unprotected until rebuilt.
+For manual builds from another HISE checkout, see
+[`diagnostics/gain-overload/README.md`](diagnostics/gain-overload/README.md).
+
 1. **Save the active project in HISE.** The preparation script reads
    `oi grandad/XmlPresetBackups/oi grandad.xml`, including its sibling
    `oi grandadUIData/` UI files. Saving a different XML with the same name elsewhere
@@ -24,12 +30,11 @@ from the live export. Updating only `Binaries/Source` leaves CI using old code.
 
 3. **Refresh all three CI snapshots.** From the repository root, run:
 
-   ```sh
-   bash "./oi grandad/BuildScripts/prepare_ci_exports.sh" \
-     --hise-bin "/Users/rick/HISE Standalone - App 2026-07-13 16-23-07/HISE.app" \
-     --hise-source "/Users/rick/Documents/GitHub/HISE"
-   ```
-
+bash "./oi grandad/BuildScripts/prepare_ci_exports.sh" \
+  --hise-bin "/Users/rick/HISE Standalone - App 2026-07-13 16-23-07/HISE.app" \
+  --hise-source "/Users/rick/Documents/GitHub/HISE"
+  
+  
    Paste the command itself into Terminal, starting with `bash`. The `sh` label
    above the code block identifies its syntax; it is not a separate command.
    Do not escape spaces inside double-quoted paths. Each continuation backslash

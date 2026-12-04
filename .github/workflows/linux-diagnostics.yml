@@ -38,6 +38,9 @@ jobs:
           test -n "$expected"
           test "$actual" = "$expected"
 
+      - name: Apply HISE audio safety patches
+        run: python3 tools/apply_hise_audio_safety.py
+
       - name: Resolve export roots
         shell: bash
         run: |

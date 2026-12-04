@@ -5363,6 +5363,7 @@
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\MainControllerHelpers.h"/>
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\MainControllerShell.h"/>
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\MiscComponents.h"/>
+    <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\OiGrandadAudioSafety.h"/>
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\Popup.h"/>
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\PresetHandler.h"/>
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\ProjectDocumentation.h"/>

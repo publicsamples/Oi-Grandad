@@ -6831,6 +6831,9 @@
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\MiscComponents.h">
       <Filter>JUCE Modules\hi_core\hi_core</Filter>
     </ClInclude>
+    <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\OiGrandadAudioSafety.h">
+      <Filter>JUCE Modules\hi_core\hi_core</Filter>
+    </ClInclude>
     <ClInclude Include="..\..\..\..\..\HISE\hi_core\hi_core\Popup.h">
       <Filter>JUCE Modules\hi_core\hi_core</Filter>
     </ClInclude>
