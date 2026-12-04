@@ -1,0 +1,1131 @@
+{
+  "updated_presets": 61,
+  "files_changed": 61,
+  "delay_time_routes_removed": 90,
+  "older_presets_untouched": [
+    "Expansion/FX/Too many plucks.preset",
+    "Expansion/Grooves/Bounce to nowhere.preset",
+    "Expansion/Grooves/Charmball.preset",
+    "Expansion/Grooves/Social Climber.preset",
+    "Expansion/Grooves/break.preset",
+    "Expansion/Pads/Hits Radio 2.preset",
+    "Expansion/Pads/Hits Radio.preset",
+    "Expansion/Pads/Kite.preset",
+    "Expansion/Pads/Noise chord + helper.preset",
+    "Expansion/Pads/Table test.preset"
+  ],
+  "compressor_off_value": 1,
+  "max_grains_menu_value": 2,
+  "max_grains": 8,
+  "changed": [
+    {
+      "file": "Expansion/Drones & Ambient/Another Grace.preset",
+      "removed_routes": []
+    },
+    {
+      "file": "Expansion/Drones & Ambient/ClimA.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/CreepMidler.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.08000004291534424",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Four Stretch.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.20000004768371582",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Further Goo.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/JJ.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.8599999994039536",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Marimbob.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Muddy.preset",
+      "removed_routes": []
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Passing Autumn.preset",
+      "removed_routes": []
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Sacre.preset",
+      "removed_routes": []
+    },
+    {
+      "file": "Expansion/Drones & Ambient/SnowFields.preset",
+      "removed_routes": []
+    },
+    {
+      "file": "Expansion/Drones & Ambient/Tappers.preset",
+      "removed_routes": []
+    },
+    {
+      "file": "Expansion/Drones & Ambient/chorgan.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Drones & Ambient/mass.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/CastleGirls.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/Dorky.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/Jinx.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.3199999928474426",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/Scary.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/Siily.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/SqrMeetTri.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "17",
+          "Intensity": "-0.760000005364418",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "16",
+          "Intensity": "0.559999942779541",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "14",
+          "Intensity": "-1",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/SweepTheBleep.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.08000004291534424",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.3199999928474426",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/Turn the bloody space invaders off.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/XF Bells.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/aquantize.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/lemon party.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/FX/sculpted.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/3 radios.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/50bpmPls.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "16",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Balls of summer.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Better Than.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/BudGittens.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "17",
+          "Intensity": "-0.760000005364418",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "16",
+          "Intensity": "0.559999942779541",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "14",
+          "Intensity": "-1",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Dark Intro.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Disco Grandad.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Fast Maj.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.25999999046325684",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Gets off lawn.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Groove.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Head Removal.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "0.6399999856948853",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Higher Than.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Holo.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Hoodlum.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "16",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/I'm not here to make your life easier.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.08000004291534424",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "0.24000000953674316",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.22000002861022938",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Inseen2.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Lost Love.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/MoveBugs.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Old Bean.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "16",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/Ptc.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/SUB TEL.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.5600000023841858",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_3_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "11",
+          "Intensity": "-0.46000003814697255",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/TreeGroove.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Grooves/rock listens.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Misc/00 Initial Patch.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Misc/Grain Acid.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.020000040531158447",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Misc/Granddad was a cowboy.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/Birdlike.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_1_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "18",
+          "Intensity": "-1",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        },
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "0.24000000953674316",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/Buttery.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/DFsweeper.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/Distant.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/Fly.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/Licks.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/Peacock.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.04000002145767223",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/TryToy.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    },
+    {
+      "file": "Expansion/Pads/XF sweepa.preset",
+      "removed_routes": [
+        {
+          "TargetId": "Voice_2_PostFX_Meta1",
+          "Mode": "1",
+          "SourceIndex": "21",
+          "Intensity": "-0.12000000476837158",
+          "AuxIndex": "-1",
+          "AuxIntensity": "0",
+          "Inverted": "0"
+        }
+      ]
+    }
+  ]
+}
