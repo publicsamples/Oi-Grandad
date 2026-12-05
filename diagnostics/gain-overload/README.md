@@ -1,5 +1,72 @@
 # Gain overload investigation — 4 December 2026
 
+## Diagnostic build — 5 December 2026
+
+Diagnostics are now part of the repository-owned HISE patches and will be
+included by the next CI build. No preset conversion or fresh XML export is needed
+for these engine changes. Existing binaries do not acquire the counters.
+
+Click inside the instrument and press **Control + Option + D** on macOS
+(**Ctrl + Alt + D** on Windows/Linux) to open **Audio safety diagnostics**.
+Use the Control key on macOS, not Command. The separate native window has live
+statistics, **Reset statistics** and **Export report…**. The shortcut and dialog
+have passed native C++ syntax checks; visual layout and host keyboard delivery
+still need checking in the built instrument.
+
+Suggested session:
+
+1. Open a fresh instance with the sample collection available. Open diagnostics.
+2. Click Reset statistics, then confirm the reset is no longer pending. Reset is
+   applied on the next audio callback; a suspended host may need playback enabled.
+3. Exercise CreepMidler -> Four Stretch and other combinations with held notes,
+   releases and stopped/started transport. Keep the same instance alive.
+4. Check Track2 and voice 4 observation counts in the exported report to confirm
+   those paths actually ran. A zero anomaly count on an unexercised path gives
+   no useful assurance.
+5. Export a report before closing/reinitialising the instance or resetting again.
+   Export even if everything seems normal. Reports contain local preset paths;
+   no audio is recorded or included.
+
+Interpretation:
+
+- **Range clips**: normalized values outside 0–1. Additive modulation can cause
+  these normally; they are not automatically an overload.
+- **Extreme**: magnitude above 4 in normalized tracking/gain units, measured
+  before the existing safety clamps.
+- **Non-finite**: NaN/infinity before those clamps; always worth investigating.
+- **Limited blocks**: raw output exceeded the 0.98 ceiling; ordinary hot patches
+  can do this. Recovery blocks also count the subsequent limiter release.
+- **Emergency faults / latched mute**: a non-finite output or sample magnitude
+  above 8 reached the final guard. This is containment, not an uneventful pass.
+
+Counters are per instance, survive preset changes and host prepare calls, and
+are never saved in presets/DAW state. Reset clears statistics and recent numeric
+events, but retains preset history and cannot release the safety mute or reset
+the limiter. A host prepare call resets the guard's mute as before; counters
+remain available. Closing the instance loses its diagnostics.
+
+The audio path uses lock-free 32-bit counters and a 128-entry atomic event ring.
+It performs no diagnostic file IO, string formatting, allocation or mutex
+acquisition. The UI polls at 2 Hz. Preset-load history uses a separate lock only
+on the loading/message threads. Export reports are live, approximate snapshots.
+Source counts describe affected processing calls (potentially several per host
+block), not samples or unique incidents. Historical source peaks in events are
+maxima since reset; output fault events identify the first affected channel.
+
+The JSON includes product version, Git/source fingerprint, compile timestamp,
+format, platform, latest sample rate/block size, per-location observations,
+output peak/limiting/mute statistics, and the latest 128 preset-load requests
+and numeric fault events. A transition token links events to the requested
+preset. Load requests are recorded before restoration, not proof it completed.
+Older events/history may be overwritten; affected-event counts remain until
+reset. Counters wrap after 2^32 affected calls, so export/reset between sessions.
+
+Validation includes fault injection, normal/fast-math configurations, counter
+attribution, concurrent counter updates/event snapshots, event-ring wraparound,
+bit-identical audio with telemetry enabled/disabled, and resets that cannot
+unmute. The patcher is checked on the clean pinned HISE source and on repeated
+application. Full plug-in playback/host UI testing is still performed separately.
+
 Reported reproduction: load **CreepMidler**, then **Four Stretch**. Four Stretch
 usually works from other states. Removing its fourth voice's tracking-to-volume
 route prevents the reported overload. No audio was played during this investigation.

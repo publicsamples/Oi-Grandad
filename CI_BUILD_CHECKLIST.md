@@ -17,6 +17,8 @@ safety patch before compiling. The preparation helper applies it to the selected
 `--hise-source` checkout too. Existing binaries remain unprotected until rebuilt.
 For manual builds from another HISE checkout, see
 [`diagnostics/gain-overload/README.md`](diagnostics/gain-overload/README.md).
+The diagnostic build also exposes an audio-safety window using Control+Option+D
+on macOS (Ctrl+Alt+D on Windows/Linux), with live counters and JSON report export.
 
 1. **Save the active project in HISE.** The preparation script reads
    `oi grandad/XmlPresetBackups/oi grandad.xml`, including its sibling
